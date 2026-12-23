@@ -1,0 +1,23 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Secrets et variables d'environnement
+.env
+.streamlit/secrets.toml
+
+# Données brutes privées
+data/brut/

@@ -1,0 +1,9 @@
+﻿indicateur,valeur,unite,population_reference,definition,periode,source,document_source,reference_page_pdf
+Population en âge de travailler,12120496.0,personnes,Population âgée de 15 ans et plus,Population âgée de 15 ans et plus,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,3
+Population active,6779717.0,personnes,Population âgée de 15 ans et plus,Population active,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,3
+Taux d'activité,55.9,%,Population âgée de 15 ans et plus,Part de la population active dans la population en âge de travailler,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,3
+Taux d'emploi,41.4,%,Population âgée de 15 ans et plus,Taux d'emploi selon le rapport ANSD ; aides familiaux exclus,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,3
+Part de l'emploi salarié,41.0,%,Ensemble des emplois,Part de l'emploi salarié dans l'ensemble des emplois,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,3
+Taux de chômage élargi,19.1,%,Population active au sens élargi,Chômage selon la définition élargie utilisée par l'ANSD,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,3
+Taux de chômage BIT,3.2,%,Population active au sens strict du BIT,Chômage selon les critères stricts du BIT,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,3
+Taux de NEET,35.3,%,Jeunes âgés de 15 à 24 ans,Jeunes sans emploi et ne suivant ni études ni formation,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,3

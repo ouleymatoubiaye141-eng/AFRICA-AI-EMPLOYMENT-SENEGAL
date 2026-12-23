@@ -1,0 +1,6 @@
+﻿dimension,modalite,valeur,periode,source,document_source,reference_page_pdf
+National,Ensemble,35.3,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8
+Milieu de résidence,Urbain,27.5,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8
+Milieu de résidence,Rural,46.3,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8
+Sexe,Hommes,29.4,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8
+Sexe,Femmes,40.4,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8

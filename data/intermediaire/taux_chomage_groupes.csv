@@ -1,0 +1,6 @@
+﻿dimension,modalite,valeur,periode,source,document_source,reference_page_pdf
+National,Ensemble,19.1,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8
+Milieu de résidence,Urbain,12.6,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8
+Milieu de résidence,Rural,29.2,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8
+Age,Jeunes (15-34 ans),23.5,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8
+Age,Adultes (35 ans et plus),14.7,Deuxième trimestre 2026,ANSD - Rapport ENES T2 2026,data/brut/ENES_T2_2026_ANSD.pdf,8

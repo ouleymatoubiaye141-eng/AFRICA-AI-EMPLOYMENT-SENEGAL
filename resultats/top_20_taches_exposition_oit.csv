@@ -1,0 +1,21 @@
+ISCO_08,Title,taskID,Task_ISCO,score_2025,potential25,source
+5244,Contact Centre Salespersons,4,Arranging appointments for sales representatives;,0.7625,Exposed: Gradient 4,predicted
+4120,Secretaries (general),5,Screening requests for meetings or appointments and helping to organize meetings;,0.76,Exposed: Gradient 3,predicted
+9623,Meter Readers and Vending-machine Collectors,3,"Reading electricity, gas or water meters and recording consumption;",0.75,Exposed: Gradient 1,predicted
+4132,Data Entry Clerks,2,"Entering numerical data, codes and text from source material into computer-compatible storage and processing devices;",0.7375,Exposed: Gradient 4,predicted
+4226,Receptionists (general),2,Making appointments for clients;,0.735,Exposed: Gradient 3,predicted
+3342,Legal Secretaries,5,"Screening requests for meetings, and scheduling and organizing meetings;",0.735,Exposed: Gradient 3,predicted
+8322,"Car, Taxi and Van Drivers",6,Determining most appropriate route;,0.735,Exposed: Gradient 1,predicted
+3514,Web Technicians,6,Creating and modifying web pages;,0.725,Exposed: Gradient 3,predicted
+4132,Data Entry Clerks,1,"Receiving and registering invoices, forms, records and other documents for data capture;",0.7150000000000001,Exposed: Gradient 4,predicted
+5244,Contact Centre Salespersons,7,Maintaining statistics of calls made and successes achieved;,0.7150000000000001,Exposed: Gradient 4,predicted
+3343,Administrative and Executive Secretaries,3,"Screening requests for meetings, and scheduling and organizing meetings and travel arrangements;",0.7150000000000001,Exposed: Gradient 3,predicted
+4110,General Office Clerks,8,"Transcribing information onto computers, and proofreading and correcting copy.",0.7125,Exposed: Gradient 4,predicted
+4311,Accounting and Bookkeeping Clerks,4,"Calculating, preparing and issuing bills, invoices, account statements and other financial statements according to established procedures.",0.71,Exposed: Gradient 4,predicted
+3141,Life Science Technicians (excluding Medical),9,Using computers to develop models and analyse data;,0.7050000000000001,Exposed: Gradient 1,predicted
+4311,Accounting and Bookkeeping Clerks,2,"Operating computers programmed with accounting software to record, store and analyse information;",0.7,Exposed: Gradient 4,predicted
+3433,"Gallery, Museum and Library Technicians",7,Entering data into databases and editing computer records;,0.7,Exposed: Gradient 1,predicted
+2643,"Translators, Interpreters and Other Linguists",6,Revising and correcting translated material.,0.7,Exposed: Gradient 3,predicted
+4313,Payroll Clerks,5,"Verifying attendance, hours worked and pay adjustments, and posting information onto designated records.",0.7,Exposed: Gradient 4,predicted
+4132,Data Entry Clerks,5,Importing and exporting data between different database systems and software.,0.7,Exposed: Gradient 4,predicted
+4131,Typists and Word Processing Operators,2,"Checking completed work for proper spelling, grammar, punctuation and formatting;",0.7,Exposed: Gradient 4,predicted

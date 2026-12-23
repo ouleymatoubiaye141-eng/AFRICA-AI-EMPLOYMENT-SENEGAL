@@ -1,0 +1,840 @@
+soc10,nb_isco4,codes_isco4,statut_isco4,nb_isco3,codes_isco3,statut_isco3,nb_isco2,codes_isco2,statut_isco2,nb_isco1,codes_isco1,statut_isco1
+111011,3,1112; 1113; 1120,Multiple,2,111; 112,Multiple,1,11,Unique,1,1,Unique
+111021,7,1112; 1114; 1120; 1343; 1346; 1420; 5221,Multiple,5,111; 112; 134; 142; 522,Multiple,4,11; 13; 14; 52,Multiple,2,1; 5,Multiple
+111031,2,1111; 1113,Multiple,1,111,Unique,1,11,Unique,1,1,Unique
+112011,1,1222,Unique,1,122,Unique,1,12,Unique,1,1,Unique
+112021,1,1221,Unique,1,122,Unique,1,12,Unique,1,1,Unique
+112022,1,1221,Unique,1,122,Unique,1,12,Unique,1,1,Unique
+112031,3,1114; 1219; 1222,Multiple,3,111; 121; 122,Multiple,2,11; 12,Multiple,1,1,Unique
+113011,1,1219,Unique,1,121,Unique,1,12,Unique,1,1,Unique
+113021,1,1330,Unique,1,133,Unique,1,13,Unique,1,1,Unique
+113031,2,1211; 1346,Multiple,2,121; 134,Multiple,2,12; 13,Multiple,1,1,Unique
+113051,1,1321,Unique,1,132,Unique,1,13,Unique,1,1,Unique
+113061,1,1219,Unique,1,121,Unique,1,12,Unique,1,1,Unique
+113071,1,1324,Unique,1,132,Unique,1,13,Unique,1,1,Unique
+113111,1,1212,Unique,1,121,Unique,1,12,Unique,1,1,Unique
+113121,1,1212,Unique,1,121,Unique,1,12,Unique,1,1,Unique
+113131,1,1212,Unique,1,121,Unique,1,12,Unique,1,1,Unique
+119013,2,1311; 1312,Multiple,1,131,Unique,1,13,Unique,1,1,Unique
+119021,2,1323; 7111,Multiple,2,132; 711,Multiple,2,13; 71,Multiple,2,1; 7,Multiple
+119031,1,1341,Unique,1,134,Unique,1,13,Unique,1,1,Unique
+119032,1,1345,Unique,1,134,Unique,1,13,Unique,1,1,Unique
+119033,1,1345,Unique,1,134,Unique,1,13,Unique,1,1,Unique
+119039,1,1345,Unique,1,134,Unique,1,13,Unique,1,1,Unique
+119041,1,1223,Unique,1,122,Unique,1,12,Unique,1,1,Unique
+119051,1,1412,Unique,1,141,Unique,1,14,Unique,1,1,Unique
+119061,1,1219,Unique,1,121,Unique,1,12,Unique,1,1,Unique
+119071,1,1431,Unique,1,143,Unique,1,14,Unique,1,1,Unique
+119081,1,1411,Unique,1,141,Unique,1,14,Unique,1,1,Unique
+119111,2,1342; 1343,Multiple,1,134,Unique,1,13,Unique,1,1,Unique
+119121,1,1223,Unique,1,122,Unique,1,12,Unique,1,1,Unique
+119131,1,1219,Unique,1,121,Unique,1,12,Unique,1,1,Unique
+119141,1,3334,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+119151,1,1344,Unique,1,134,Unique,1,13,Unique,1,1,Unique
+119161,1,1112,Unique,1,111,Unique,1,11,Unique,1,1,Unique
+119199,7,1114; 1213; 1219; 1322; 1349; 1431; 1439,Multiple,5,111; 121; 132; 134; 143,Multiple,4,11; 12; 13; 14,Multiple,1,1,Unique
+131011,1,3339,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+131021,1,3323,Unique,1,332,Unique,1,33,Unique,1,3,Unique
+131022,1,3323,Unique,1,332,Unique,1,33,Unique,1,3,Unique
+131023,1,3323,Unique,1,332,Unique,1,33,Unique,1,3,Unique
+131031,1,3315,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+131032,1,3315,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+131041,3,3351; 3353; 3354,Multiple,1,335,Unique,1,33,Unique,1,3,Unique
+131051,1,3339,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+131071,2,2423; 3333,Multiple,2,242; 333,Multiple,2,24; 33,Multiple,2,2; 3,Multiple
+131074,1,3333,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+131075,1,2423,Unique,1,242,Unique,1,24,Unique,1,2,Unique
+131081,1,2421,Unique,1,242,Unique,1,24,Unique,1,2,Unique
+131111,1,2421,Unique,1,242,Unique,1,24,Unique,1,2,Unique
+131121,1,3332,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+131131,1,4214,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+131141,1,2423,Unique,1,242,Unique,1,24,Unique,1,2,Unique
+131151,2,2356; 2424,Multiple,2,235; 242,Multiple,2,23; 24,Multiple,1,2,Unique
+131161,1,2431,Unique,1,243,Unique,1,24,Unique,1,2,Unique
+131199,2,2422; 3339,Multiple,2,242; 333,Multiple,2,24; 33,Multiple,2,2; 3,Multiple
+132011,1,2411,Unique,1,241,Unique,1,24,Unique,1,2,Unique
+132021,1,3315,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+132031,1,2411,Unique,1,241,Unique,1,24,Unique,1,2,Unique
+132041,1,2413,Unique,1,241,Unique,1,24,Unique,1,2,Unique
+132051,2,2412; 2413,Multiple,1,241,Unique,1,24,Unique,1,2,Unique
+132052,1,2412,Unique,1,241,Unique,1,24,Unique,1,2,Unique
+132053,1,3321,Unique,1,332,Unique,1,33,Unique,1,3,Unique
+132061,1,2413,Unique,1,241,Unique,1,24,Unique,1,2,Unique
+132071,1,3312,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+132072,1,3312,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+132081,1,3352,Unique,1,335,Unique,1,33,Unique,1,3,Unique
+132082,1,2411,Unique,1,241,Unique,1,24,Unique,1,2,Unique
+132099,1,3339,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+151111,1,2511,Unique,1,251,Unique,1,25,Unique,1,2,Unique
+151121,1,2511,Unique,1,251,Unique,1,25,Unique,1,2,Unique
+151122,1,2529,Unique,1,252,Unique,1,25,Unique,1,2,Unique
+151131,1,2514,Unique,1,251,Unique,1,25,Unique,1,2,Unique
+151132,1,2512,Unique,1,251,Unique,1,25,Unique,1,2,Unique
+151133,1,2512,Unique,1,251,Unique,1,25,Unique,1,2,Unique
+151134,2,2513; 3514,Multiple,2,251; 351,Multiple,2,25; 35,Multiple,2,2; 3,Multiple
+151141,1,2521,Unique,1,252,Unique,1,25,Unique,1,2,Unique
+151142,2,2522; 3514,Multiple,2,252; 351,Multiple,2,25; 35,Multiple,2,2; 3,Multiple
+151143,1,2523,Unique,1,252,Unique,1,25,Unique,1,2,Unique
+151151,1,3512,Unique,1,351,Unique,1,35,Unique,1,3,Unique
+151152,1,3513,Unique,1,351,Unique,1,35,Unique,1,3,Unique
+151199,2,2519; 2529,Multiple,2,251; 252,Multiple,1,25,Unique,1,2,Unique
+152011,1,2120,Unique,1,212,Unique,1,21,Unique,1,2,Unique
+152021,1,2120,Unique,1,212,Unique,1,21,Unique,1,2,Unique
+152031,1,2120,Unique,1,212,Unique,1,21,Unique,1,2,Unique
+152041,1,2120,Unique,1,212,Unique,1,21,Unique,1,2,Unique
+152091,1,3314,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+152099,1,3314,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+171011,1,2161,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+171012,1,2162,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+171021,1,2165,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+171022,1,2165,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+172011,1,2144,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172021,1,2144,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172031,1,2149,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172041,1,2145,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172051,1,2142,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172061,1,2152,Unique,1,215,Unique,1,21,Unique,1,2,Unique
+172071,1,2151,Unique,1,215,Unique,1,21,Unique,1,2,Unique
+172072,2,2152; 2153,Multiple,1,215,Unique,1,21,Unique,1,2,Unique
+172081,1,2143,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172111,1,2149,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172112,1,2141,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172121,1,2144,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172131,2,2146; 2149,Multiple,1,214,Unique,1,21,Unique,1,2,Unique
+172141,1,2144,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172151,1,2146,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172161,1,2149,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172171,1,2146,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+172199,1,2149,Unique,1,214,Unique,1,21,Unique,1,2,Unique
+173011,1,3118,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173012,1,3118,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173013,1,3118,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173019,1,3118,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173021,1,3115,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173022,1,3112,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173023,4,3113; 3114; 3155; 3522,Multiple,3,311; 315; 352,Multiple,2,31; 35,Multiple,1,3,Unique
+173024,2,3113; 3115,Multiple,1,311,Unique,1,31,Unique,1,3,Unique
+173025,1,3119,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173026,1,3119,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173027,1,3115,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+173029,4,3115; 3116; 3117; 3119,Multiple,1,311,Unique,1,31,Unique,1,3,Unique
+173031,1,3112,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+191011,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191012,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191013,2,2131; 2132,Multiple,1,213,Unique,1,21,Unique,1,2,Unique
+191021,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191022,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191023,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191029,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191031,1,2133,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191032,1,2132,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191041,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191042,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+191099,1,2131,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+192011,1,2111,Unique,1,211,Unique,1,21,Unique,1,2,Unique
+192012,1,2111,Unique,1,211,Unique,1,21,Unique,1,2,Unique
+192021,1,2112,Unique,1,211,Unique,1,21,Unique,1,2,Unique
+192031,1,2113,Unique,1,211,Unique,1,21,Unique,1,2,Unique
+192032,2,2113; 2146,Multiple,2,211; 214,Multiple,1,21,Unique,1,2,Unique
+192041,1,2133,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+192042,1,2114,Unique,1,211,Unique,1,21,Unique,1,2,Unique
+192043,1,2114,Unique,1,211,Unique,1,21,Unique,1,2,Unique
+192099,4,2111; 2112; 2113; 2114,Multiple,1,211,Unique,1,21,Unique,1,2,Unique
+193011,1,2631,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193022,1,2120,Unique,1,212,Unique,1,21,Unique,1,2,Unique
+193031,1,2634,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193032,1,2634,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193039,1,2634,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193041,1,2632,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193051,1,2164,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+193091,1,2632,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193092,1,2632,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193093,1,2633,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193094,1,2633,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+193099,2,2633; 2643,Multiple,2,263; 264,Multiple,1,26,Unique,1,2,Unique
+194011,1,3142,Unique,1,314,Unique,1,31,Unique,1,3,Unique
+194021,1,3141,Unique,1,314,Unique,1,31,Unique,1,3,Unique
+194031,1,3111,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+194041,2,3111; 3117,Multiple,1,311,Unique,1,31,Unique,1,3,Unique
+194051,1,3119,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+194061,1,3314,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+194091,1,3141,Unique,1,314,Unique,1,31,Unique,1,3,Unique
+194092,1,3119,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+194093,1,3143,Unique,1,314,Unique,1,31,Unique,1,3,Unique
+194099,2,3111; 3119,Multiple,1,311,Unique,1,31,Unique,1,3,Unique
+211011,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211012,2,2359; 2423,Multiple,2,235; 242,Multiple,2,23; 24,Multiple,1,2,Unique
+211013,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211014,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211015,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211019,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211021,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211022,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211023,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211029,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211091,1,2263,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+211092,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+211093,1,3412,Unique,1,341,Unique,1,34,Unique,1,3,Unique
+211094,1,3253,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+211099,1,2635,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+212011,1,2636,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+212021,1,2636,Unique,1,263,Unique,1,26,Unique,1,2,Unique
+212099,1,3413,Unique,1,341,Unique,1,34,Unique,1,3,Unique
+231011,1,2611,Unique,1,261,Unique,1,26,Unique,1,2,Unique
+231012,1,3411,Unique,1,341,Unique,1,34,Unique,1,3,Unique
+231021,1,2612,Unique,1,261,Unique,1,26,Unique,1,2,Unique
+231022,1,2619,Unique,1,261,Unique,1,26,Unique,1,2,Unique
+231023,1,2612,Unique,1,261,Unique,1,26,Unique,1,2,Unique
+232011,1,3411,Unique,1,341,Unique,1,34,Unique,1,3,Unique
+232091,1,3343,Unique,1,334,Unique,1,33,Unique,1,3,Unique
+232093,1,3411,Unique,1,341,Unique,1,34,Unique,1,3,Unique
+232099,1,3411,Unique,1,341,Unique,1,34,Unique,1,3,Unique
+251011,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251021,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251022,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251031,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251032,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251041,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251042,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251043,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251051,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251052,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251053,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251054,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251061,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251062,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251063,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251064,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251065,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251066,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251067,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251069,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251071,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251072,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251081,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251082,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251111,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251112,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251113,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251121,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251122,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251123,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251124,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251125,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251126,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251191,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251192,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251193,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+251194,1,2320,Unique,1,232,Unique,1,23,Unique,1,2,Unique
+251199,1,2310,Unique,1,231,Unique,1,23,Unique,1,2,Unique
+252011,1,2342,Unique,1,234,Unique,1,23,Unique,1,2,Unique
+252012,1,2342,Unique,1,234,Unique,1,23,Unique,1,2,Unique
+252021,1,2341,Unique,1,234,Unique,1,23,Unique,1,2,Unique
+252022,1,2341,Unique,1,234,Unique,1,23,Unique,1,2,Unique
+252023,1,2320,Unique,1,232,Unique,1,23,Unique,1,2,Unique
+252031,1,2330,Unique,1,233,Unique,1,23,Unique,1,2,Unique
+252032,1,2320,Unique,1,232,Unique,1,23,Unique,1,2,Unique
+252051,1,2352,Unique,1,235,Unique,1,23,Unique,1,2,Unique
+252052,1,2352,Unique,1,235,Unique,1,23,Unique,1,2,Unique
+252053,1,2352,Unique,1,235,Unique,1,23,Unique,1,2,Unique
+252054,1,2352,Unique,1,235,Unique,1,23,Unique,1,2,Unique
+252059,1,2352,Unique,1,235,Unique,1,23,Unique,1,2,Unique
+253011,1,2353,Unique,1,235,Unique,1,23,Unique,1,2,Unique
+253021,6,2353; 2354; 2355; 3422; 3423; 5165,Multiple,3,235; 342; 516,Multiple,3,23; 34; 51,Multiple,3,2; 3; 5,Multiple
+253099,3,2353; 2355; 2359,Multiple,1,235,Unique,1,23,Unique,1,2,Unique
+254011,1,2621,Unique,1,262,Unique,1,26,Unique,1,2,Unique
+254012,1,2621,Unique,1,262,Unique,1,26,Unique,1,2,Unique
+254013,1,3433,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+254021,1,2622,Unique,1,262,Unique,1,26,Unique,1,2,Unique
+254031,2,3433; 4411,Multiple,2,343; 441,Multiple,2,34; 44,Multiple,2,3; 4,Multiple
+259011,1,2622,Unique,1,262,Unique,1,26,Unique,1,2,Unique
+259021,1,2132,Unique,1,213,Unique,1,21,Unique,1,2,Unique
+259031,1,2351,Unique,1,235,Unique,1,23,Unique,1,2,Unique
+259041,1,5312,Unique,1,531,Unique,1,53,Unique,1,5,Unique
+259099,1,2359,Unique,1,235,Unique,1,23,Unique,1,2,Unique
+271011,1,2654,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+271012,5,2651; 3433; 7314; 7317; 7319,Multiple,3,265; 343; 731,Multiple,3,26; 34; 73,Multiple,3,2; 3; 7,Multiple
+271013,2,2651; 3118,Multiple,2,265; 311,Multiple,2,26; 31,Multiple,2,2; 3,Multiple
+271014,1,2166,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+271019,1,3435,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+271021,1,2163,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+271022,1,2163,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+271023,1,7549,Unique,1,754,Unique,1,75,Unique,1,7,Unique
+271024,1,2166,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+271025,1,3432,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+271026,1,3432,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+271027,1,3432,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+271029,1,2163,Unique,1,216,Unique,1,21,Unique,1,2,Unique
+272011,1,2655,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+272012,1,2654,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+272021,1,3421,Unique,1,342,Unique,1,34,Unique,1,3,Unique
+272022,1,3422,Unique,1,342,Unique,1,34,Unique,1,3,Unique
+272023,1,3422,Unique,1,342,Unique,1,34,Unique,1,3,Unique
+272031,1,2653,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+272032,1,2653,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+272041,1,2652,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+272042,1,2652,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+272099,3,2659; 3435; 5161,Multiple,3,265; 343; 516,Multiple,3,26; 34; 51,Multiple,3,2; 3; 5,Multiple
+273011,1,2656,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+273012,1,2656,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+273021,1,2656,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+273022,1,2642,Unique,1,264,Unique,1,26,Unique,1,2,Unique
+273031,1,2432,Unique,1,243,Unique,1,24,Unique,1,2,Unique
+273041,2,2641; 2642,Multiple,1,264,Unique,1,26,Unique,1,2,Unique
+273042,1,2641,Unique,1,264,Unique,1,26,Unique,1,2,Unique
+273043,2,2431; 2641,Multiple,2,243; 264,Multiple,2,24; 26,Multiple,1,2,Unique
+273091,1,2643,Unique,1,264,Unique,1,26,Unique,1,2,Unique
+273099,1,3435,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+274011,1,3521,Unique,1,352,Unique,1,35,Unique,1,3,Unique
+274012,1,3521,Unique,1,352,Unique,1,35,Unique,1,3,Unique
+274013,1,3521,Unique,1,352,Unique,1,35,Unique,1,3,Unique
+274014,1,3521,Unique,1,352,Unique,1,35,Unique,1,3,Unique
+274021,1,3431,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+274031,1,3521,Unique,1,352,Unique,1,35,Unique,1,3,Unique
+274032,1,2654,Unique,1,265,Unique,1,26,Unique,1,2,Unique
+274099,2,3435; 3521,Multiple,2,343; 352,Multiple,2,34; 35,Multiple,1,3,Unique
+291011,1,2269,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291021,1,2261,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291022,1,2261,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291023,1,2261,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291024,1,2261,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291029,1,2261,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291031,1,2265,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291041,1,2267,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291051,1,2262,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291061,1,2212,Unique,1,221,Unique,1,22,Unique,1,2,Unique
+291062,1,2211,Unique,1,221,Unique,1,22,Unique,1,2,Unique
+291063,1,2211,Unique,1,221,Unique,1,22,Unique,1,2,Unique
+291064,1,2212,Unique,1,221,Unique,1,22,Unique,1,2,Unique
+291065,1,2211,Unique,1,221,Unique,1,22,Unique,1,2,Unique
+291066,1,2212,Unique,1,221,Unique,1,22,Unique,1,2,Unique
+291067,1,2212,Unique,1,221,Unique,1,22,Unique,1,2,Unique
+291069,2,2211; 2212,Multiple,1,221,Unique,1,22,Unique,1,2,Unique
+291071,1,2240,Unique,1,224,Unique,1,22,Unique,1,2,Unique
+291081,1,2269,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291122,1,2269,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291123,1,2264,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291124,1,3211,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+291125,1,2269,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291126,1,3259,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+291127,1,2266,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291128,1,2264,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291129,1,2269,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291131,1,2250,Unique,1,225,Unique,1,22,Unique,1,2,Unique
+291141,1,2221,Unique,1,222,Unique,1,22,Unique,1,2,Unique
+291151,1,2221,Unique,1,222,Unique,1,22,Unique,1,2,Unique
+291161,1,2222,Unique,1,222,Unique,1,22,Unique,1,2,Unique
+291171,1,2221,Unique,1,222,Unique,1,22,Unique,1,2,Unique
+291181,1,2266,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+291199,3,2230; 2269; 3255,Multiple,3,223; 226; 325,Multiple,2,22; 32,Multiple,2,2; 3,Multiple
+292011,1,3212,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292012,1,3212,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292021,1,3251,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292031,1,3259,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292032,1,3211,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292033,1,3211,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292034,1,3211,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292035,1,3211,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292041,1,3258,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292051,1,3259,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292052,1,3213,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292053,1,3259,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292054,1,3259,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292056,1,3240,Unique,1,324,Unique,1,32,Unique,1,3,Unique
+292057,1,3256,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292061,1,3221,Unique,1,322,Unique,1,32,Unique,1,3,Unique
+292071,1,3252,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292081,1,3254,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+292091,1,3214,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292092,1,3214,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+292099,1,3259,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+299011,1,2263,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+299012,1,3257,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+299091,1,3423,Unique,1,342,Unique,1,34,Unique,1,3,Unique
+299092,1,2269,Unique,1,226,Unique,1,22,Unique,1,2,Unique
+299099,3,3222; 3230; 3259,Multiple,3,322; 323; 325,Multiple,1,32,Unique,1,3,Unique
+311011,1,5322,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+311013,1,5321,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+311014,1,5321,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+311015,1,5329,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+312011,1,3259,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+312012,1,5329,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+312021,1,3255,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+312022,1,5329,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+319011,1,3255,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+319091,2,3251; 5329,Multiple,2,325; 532,Multiple,2,32; 53,Multiple,2,3; 5,Multiple
+319092,1,3256,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+319093,1,5329,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+319094,1,3344,Unique,1,334,Unique,1,33,Unique,1,3,Unique
+319095,1,5329,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+319096,2,3240; 5164,Multiple,2,324; 516,Multiple,2,32; 51,Multiple,2,3; 5,Multiple
+319097,1,5329,Unique,1,532,Unique,1,53,Unique,1,5,Unique
+319099,2,3259; 5329,Multiple,2,325; 532,Multiple,2,32; 53,Multiple,2,3; 5,Multiple
+331011,1,5413,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+331012,3,3351; 3355; 5412,Multiple,2,335; 541,Multiple,2,33; 54,Multiple,2,3; 5,Multiple
+331021,3,3112; 3119; 5411,Multiple,2,311; 541,Multiple,2,31; 54,Multiple,2,3; 5,Multiple
+331099,2,5414; 5419,Multiple,1,541,Unique,1,54,Unique,1,5,Unique
+332011,1,5411,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+332021,2,3112; 3119,Multiple,1,311,Unique,1,31,Unique,1,3,Unique
+332022,1,3119,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+333011,1,3411,Unique,1,341,Unique,1,34,Unique,1,3,Unique
+333012,1,5413,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+333021,1,3355,Unique,1,335,Unique,1,33,Unique,1,3,Unique
+333031,1,5419,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+333041,1,5419,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+333051,2,3351; 5412,Multiple,2,335; 541,Multiple,2,33; 54,Multiple,2,3; 5,Multiple
+333052,1,5412,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+339011,1,5419,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+339021,1,3411,Unique,1,341,Unique,1,34,Unique,1,3,Unique
+339031,2,3411; 5414,Multiple,2,341; 541,Multiple,2,34; 54,Multiple,2,3; 5,Multiple
+339032,1,5414,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+339091,1,5419,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+339092,1,5419,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+339093,1,5414,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+339099,1,5419,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+351011,1,3434,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+351012,2,3434; 5120,Multiple,2,343; 512,Multiple,2,34; 51,Multiple,2,3; 5,Multiple
+352011,1,9411,Unique,1,941,Unique,1,94,Unique,1,9,Unique
+352012,1,5120,Unique,1,512,Unique,1,51,Unique,1,5,Unique
+352013,1,5120,Unique,1,512,Unique,1,51,Unique,1,5,Unique
+352014,1,5120,Unique,1,512,Unique,1,51,Unique,1,5,Unique
+352015,2,5120; 9411,Multiple,2,512; 941,Multiple,2,51; 94,Multiple,2,5; 9,Multiple
+352019,1,5120,Unique,1,512,Unique,1,51,Unique,1,5,Unique
+352021,1,9412,Unique,1,941,Unique,1,94,Unique,1,9,Unique
+353011,1,5132,Unique,1,513,Unique,1,51,Unique,1,5,Unique
+353021,1,5246,Unique,1,524,Unique,1,52,Unique,1,5,Unique
+353022,1,5246,Unique,1,524,Unique,1,52,Unique,1,5,Unique
+353031,1,5131,Unique,1,513,Unique,1,51,Unique,1,5,Unique
+353041,2,5131; 5212,Multiple,2,513; 521,Multiple,2,51; 52,Multiple,1,5,Unique
+359011,2,5246; 9412,Multiple,2,524; 941,Multiple,2,52; 94,Multiple,2,5; 9,Multiple
+359021,1,9412,Unique,1,941,Unique,1,94,Unique,1,9,Unique
+359031,1,5169,Unique,1,516,Unique,1,51,Unique,1,5,Unique
+359099,1,9412,Unique,1,941,Unique,1,94,Unique,1,9,Unique
+371011,2,5151; 5152,Multiple,1,515,Unique,1,51,Unique,1,5,Unique
+371012,2,6113; 7544,Multiple,2,611; 754,Multiple,2,61; 75,Multiple,2,6; 7,Multiple
+372011,3,5153; 9112; 9123,Multiple,3,515; 911; 912,Multiple,2,51; 91,Multiple,2,5; 9,Multiple
+372012,2,9111; 9112,Multiple,1,911,Unique,1,91,Unique,1,9,Unique
+372019,2,7133; 9129,Multiple,2,713; 912,Multiple,2,71; 91,Multiple,2,7; 9,Multiple
+372021,1,7544,Unique,1,754,Unique,1,75,Unique,1,7,Unique
+373011,1,9214,Unique,1,921,Unique,1,92,Unique,1,9,Unique
+373012,1,7544,Unique,1,754,Unique,1,75,Unique,1,7,Unique
+373013,1,6113,Unique,1,611,Unique,1,61,Unique,1,6,Unique
+373019,3,9214; 9613; 9622,Multiple,3,921; 961; 962,Multiple,2,92; 96,Multiple,1,9,Unique
+391011,1,4212,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+391012,1,4212,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+391021,10,3423; 4414; 5113; 5141; 5142; 5162; 5164; 5169; 5311; 5322,Multiple,7,342; 441; 511; 514; 516; 531; 532,Multiple,4,34; 44; 51; 53,Multiple,3,3; 4; 5,Multiple
+392011,1,5164,Unique,1,516,Unique,1,51,Unique,1,5,Unique
+392021,1,5164,Unique,1,516,Unique,1,51,Unique,1,5,Unique
+393011,1,4212,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+393012,1,4212,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+393019,1,4212,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+393021,1,9629,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+393031,1,9629,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+393091,2,8343; 9629,Multiple,2,834; 962,Multiple,2,83; 96,Multiple,2,8; 9,Multiple
+393092,1,3435,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+393093,1,9629,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+393099,1,3435,Unique,1,343,Unique,1,34,Unique,1,3,Unique
+394011,1,5163,Unique,1,516,Unique,1,51,Unique,1,5,Unique
+394021,1,5163,Unique,1,516,Unique,1,51,Unique,1,5,Unique
+394031,1,5163,Unique,1,516,Unique,1,51,Unique,1,5,Unique
+395011,1,5141,Unique,1,514,Unique,1,51,Unique,1,5,Unique
+395012,2,5141; 5142,Multiple,1,514,Unique,1,51,Unique,1,5,Unique
+395091,1,5142,Unique,1,514,Unique,1,51,Unique,1,5,Unique
+395092,1,5142,Unique,1,514,Unique,1,51,Unique,1,5,Unique
+395093,1,5142,Unique,1,514,Unique,1,51,Unique,1,5,Unique
+395094,1,5142,Unique,1,514,Unique,1,51,Unique,1,5,Unique
+396011,1,9621,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+396012,1,4224,Unique,1,422,Unique,1,42,Unique,1,4,Unique
+397011,1,5113,Unique,1,511,Unique,1,51,Unique,1,5,Unique
+397012,1,5113,Unique,1,511,Unique,1,51,Unique,1,5,Unique
+399011,1,5311,Unique,1,531,Unique,1,53,Unique,1,5,Unique
+399021,3,4414; 5162; 5322,Multiple,3,441; 516; 532,Multiple,3,44; 51; 53,Multiple,2,4; 5,Multiple
+399031,1,3423,Unique,1,342,Unique,1,34,Unique,1,3,Unique
+399032,1,5169,Unique,1,516,Unique,1,51,Unique,1,5,Unique
+399041,1,5169,Unique,1,516,Unique,1,51,Unique,1,5,Unique
+399099,4,5152; 5162; 5169; 9510,Multiple,3,515; 516; 951,Multiple,2,51; 95,Multiple,2,5; 9,Multiple
+411011,1,5222,Unique,1,522,Unique,1,52,Unique,1,5,Unique
+411012,9,2433; 2434; 3311; 3321; 3322; 3324; 3334; 3339; 4221,Multiple,5,243; 331; 332; 333; 422,Multiple,3,24; 33; 42,Multiple,3,2; 3; 4,Multiple
+412011,1,5230,Unique,1,523,Unique,1,52,Unique,1,5,Unique
+412012,1,5230,Unique,1,523,Unique,1,52,Unique,1,5,Unique
+412021,1,5249,Unique,1,524,Unique,1,52,Unique,1,5,Unique
+412022,1,5223,Unique,1,522,Unique,1,52,Unique,1,5,Unique
+412031,1,5223,Unique,1,522,Unique,1,52,Unique,1,5,Unique
+413011,1,3339,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+413021,1,3321,Unique,1,332,Unique,1,33,Unique,1,3,Unique
+413031,2,3311; 3324,Multiple,2,331; 332,Multiple,1,33,Unique,1,3,Unique
+413041,2,3339; 4221,Multiple,2,333; 422,Multiple,2,33; 42,Multiple,2,3; 4,Multiple
+413099,1,3322,Unique,1,332,Unique,1,33,Unique,1,3,Unique
+414011,3,2433; 2434; 3322,Multiple,2,243; 332,Multiple,2,24; 33,Multiple,2,2; 3,Multiple
+414012,1,3322,Unique,1,332,Unique,1,33,Unique,1,3,Unique
+419011,1,5242,Unique,1,524,Unique,1,52,Unique,1,5,Unique
+419012,1,5241,Unique,1,524,Unique,1,52,Unique,1,5,Unique
+419021,1,3334,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+419022,1,3334,Unique,1,333,Unique,1,33,Unique,1,3,Unique
+419031,1,2434,Unique,1,243,Unique,1,24,Unique,1,2,Unique
+419041,1,5244,Unique,1,524,Unique,1,52,Unique,1,5,Unique
+419091,4,5211; 5212; 5243; 9520,Multiple,3,521; 524; 952,Multiple,2,52; 95,Multiple,2,5; 9,Multiple
+419099,3,3339; 4213; 5249,Multiple,3,333; 421; 524,Multiple,3,33; 42; 52,Multiple,3,3; 4; 5,Multiple
+431011,1,3341,Unique,1,334,Unique,1,33,Unique,1,3,Unique
+432011,1,4223,Unique,1,422,Unique,1,42,Unique,1,4,Unique
+432021,1,4223,Unique,1,422,Unique,1,42,Unique,1,4,Unique
+432099,1,4229,Unique,1,422,Unique,1,42,Unique,1,4,Unique
+433011,1,4214,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+433021,1,4311,Unique,1,431,Unique,1,43,Unique,1,4,Unique
+433031,2,3313; 4311,Multiple,2,331; 431,Multiple,2,33; 43,Multiple,2,3; 4,Multiple
+433041,1,4212,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+433051,1,4313,Unique,1,431,Unique,1,43,Unique,1,4,Unique
+433061,1,4110,Unique,1,411,Unique,1,41,Unique,1,4,Unique
+433071,1,4211,Unique,1,421,Unique,1,42,Unique,1,4,Unique
+433099,2,4213; 4312,Multiple,2,421; 431,Multiple,2,42; 43,Multiple,1,4,Unique
+434011,1,4312,Unique,1,431,Unique,1,43,Unique,1,4,Unique
+434021,2,4225; 4419,Multiple,2,422; 441,Multiple,2,42; 44,Multiple,1,4,Unique
+434031,1,3354,Unique,1,335,Unique,1,33,Unique,1,3,Unique
+434041,1,4312,Unique,1,431,Unique,1,43,Unique,1,4,Unique
+434051,1,4222,Unique,1,422,Unique,1,42,Unique,1,4,Unique
+434061,2,3353; 4229,Multiple,2,335; 422,Multiple,2,33; 42,Multiple,2,3; 4,Multiple
+434071,1,4415,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+434081,1,4224,Unique,1,422,Unique,1,42,Unique,1,4,Unique
+434111,1,4227,Unique,1,422,Unique,1,42,Unique,1,4,Unique
+434121,1,4411,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+434131,1,4312,Unique,1,431,Unique,1,43,Unique,1,4,Unique
+434141,1,4312,Unique,1,431,Unique,1,43,Unique,1,4,Unique
+434151,1,4419,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+434161,1,4416,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+434171,3,4222; 4225; 4226,Multiple,1,422,Unique,1,42,Unique,1,4,Unique
+434181,1,4221,Unique,1,422,Unique,1,42,Unique,1,4,Unique
+434199,2,4229; 4419,Multiple,2,422; 441,Multiple,2,42; 44,Multiple,1,4,Unique
+435011,2,3324; 3331,Multiple,2,332; 333,Multiple,1,33,Unique,1,3,Unique
+435021,4,4412; 8321; 9331; 9621,Multiple,4,441; 832; 933; 962,Multiple,4,44; 83; 93; 96,Multiple,3,4; 8; 9,Multiple
+435031,1,5419,Unique,1,541,Unique,1,54,Unique,1,5,Unique
+435032,1,4323,Unique,1,432,Unique,1,43,Unique,1,4,Unique
+435041,1,9623,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+435051,2,4211; 4412,Multiple,2,421; 441,Multiple,2,42; 44,Multiple,1,4,Unique
+435052,1,4412,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+435053,1,4412,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+435061,1,4322,Unique,1,432,Unique,1,43,Unique,1,4,Unique
+435071,2,3331; 4321,Multiple,2,333; 432,Multiple,2,33; 43,Multiple,2,3; 4,Multiple
+435081,2,4321; 9334,Multiple,2,432; 933,Multiple,2,43; 93,Multiple,2,4; 9,Multiple
+435111,1,4321,Unique,1,432,Unique,1,43,Unique,1,4,Unique
+436011,1,3343,Unique,1,334,Unique,1,33,Unique,1,3,Unique
+436012,1,3342,Unique,1,334,Unique,1,33,Unique,1,3,Unique
+436013,1,3344,Unique,1,334,Unique,1,33,Unique,1,3,Unique
+436014,1,4120,Unique,1,412,Unique,1,41,Unique,1,4,Unique
+439011,1,3511,Unique,1,351,Unique,1,35,Unique,1,3,Unique
+439021,1,4132,Unique,1,413,Unique,1,41,Unique,1,4,Unique
+439022,1,4131,Unique,1,413,Unique,1,41,Unique,1,4,Unique
+439031,1,7321,Unique,1,732,Unique,1,73,Unique,1,7,Unique
+439041,1,4312,Unique,1,431,Unique,1,43,Unique,1,4,Unique
+439051,1,4412,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+439061,1,4110,Unique,1,411,Unique,1,41,Unique,1,4,Unique
+439071,1,4415,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+439081,1,4413,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+439111,1,3314,Unique,1,331,Unique,1,33,Unique,1,3,Unique
+439199,1,4419,Unique,1,441,Unique,1,44,Unique,1,4,Unique
+451011,13,6111; 6112; 6114; 6121; 6122; 6123; 6129; 6130; 6210; 6221; 6222; 6223; 6224,Multiple,5,611; 612; 613; 621; 622,Multiple,2,61; 62,Multiple,1,6,Unique
+452011,3,3257; 3359; 7515,Multiple,3,325; 335; 751,Multiple,3,32; 33; 75,Multiple,2,3; 7,Multiple
+452021,6,6121; 6122; 6123; 6129; 6130; 6221,Multiple,3,612; 613; 622,Multiple,2,61; 62,Multiple,1,6,Unique
+452041,3,7515; 7516; 7535,Multiple,2,751; 753,Multiple,1,75,Unique,1,7,Unique
+452091,6,6111; 6112; 6113; 6114; 6130; 8341,Multiple,3,611; 613; 834,Multiple,2,61; 83,Multiple,2,6; 8,Multiple
+452092,5,6310; 6330; 9211; 9213; 9214,Multiple,3,631; 633; 921,Multiple,2,63; 92,Multiple,2,6; 9,Multiple
+452093,5,6320; 6330; 9212; 9213; 9216,Multiple,3,632; 633; 921,Multiple,2,63; 92,Multiple,2,6; 9,Multiple
+452099,3,9211; 9212; 9213,Multiple,1,921,Unique,1,92,Unique,1,9,Unique
+453011,4,6222; 6223; 6340; 9216,Multiple,3,622; 634; 921,Multiple,3,62; 63; 92,Multiple,2,6; 9,Multiple
+453021,2,6224; 6340,Multiple,2,622; 634,Multiple,2,62; 63,Multiple,1,6,Unique
+454011,2,6210; 9215,Multiple,2,621; 921,Multiple,2,62; 92,Multiple,2,6; 9,Multiple
+454021,1,6210,Unique,1,621,Unique,1,62,Unique,1,6,Unique
+454022,2,6210; 8341,Multiple,2,621; 834,Multiple,2,62; 83,Multiple,2,6; 8,Multiple
+454023,1,6210,Unique,1,621,Unique,1,62,Unique,1,6,Unique
+454029,2,6210; 9215,Multiple,2,621; 921,Multiple,2,62; 92,Multiple,2,6; 9,Multiple
+471011,2,3121; 3123,Multiple,1,312,Unique,1,31,Unique,1,3,Unique
+472011,1,7213,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+472021,1,7112,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+472022,1,7113,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+472031,1,7115,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+472041,1,7122,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472042,1,7122,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472043,1,7122,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472044,1,7122,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472051,1,7114,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+472053,1,7114,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+472061,1,9313,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+472071,1,8342,Unique,1,834,Unique,1,83,Unique,1,8,Unique
+472072,1,8342,Unique,1,834,Unique,1,83,Unique,1,8,Unique
+472073,1,8342,Unique,1,834,Unique,1,83,Unique,1,8,Unique
+472081,1,7123,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472082,1,7123,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472111,1,7411,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+472121,1,7125,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472131,1,7124,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472132,1,7124,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472141,1,7131,Unique,1,713,Unique,1,71,Unique,1,7,Unique
+472142,1,7131,Unique,1,713,Unique,1,71,Unique,1,7,Unique
+472151,1,7126,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472152,1,7126,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472161,1,7123,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472171,1,7214,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+472181,1,7121,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+472211,1,7213,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+472221,1,7214,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+472231,2,7119; 7411,Multiple,2,711; 741,Multiple,2,71; 74,Multiple,1,7,Unique
+473011,1,9313,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+473012,1,9313,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+473013,1,9313,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+473014,1,9313,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+473015,1,9313,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+473016,1,9313,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+473019,2,9312; 9313,Multiple,1,931,Unique,1,93,Unique,1,9,Unique
+474011,1,3112,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+474021,1,7412,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+474031,1,7119,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+474041,1,7119,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+474051,1,9312,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+474061,1,9312,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+474071,1,9129,Unique,1,912,Unique,1,91,Unique,1,9,Unique
+474091,2,7113; 7114,Multiple,1,711,Unique,1,71,Unique,1,7,Unique
+474099,1,7119,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+475011,1,8113,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475012,1,8113,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475013,1,8113,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475021,2,8111; 8113,Multiple,1,811,Unique,1,81,Unique,1,8,Unique
+475031,1,7542,Unique,1,754,Unique,1,75,Unique,1,7,Unique
+475041,1,8111,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475042,1,8111,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475049,1,8111,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475051,1,8111,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475061,1,8111,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475071,1,8113,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+475081,1,9311,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+475099,1,9311,Unique,1,931,Unique,1,93,Unique,1,9,Unique
+491011,11,7127; 7231; 7232; 7233; 7234; 7311; 7312; 7412; 7413; 7421; 7422,Multiple,5,712; 723; 731; 741; 742,Multiple,4,71; 72; 73; 74,Multiple,1,7,Unique
+492011,2,7421; 7422,Multiple,1,742,Unique,1,74,Unique,1,7,Unique
+492021,1,7422,Unique,1,742,Unique,1,74,Unique,1,7,Unique
+492022,1,7422,Unique,1,742,Unique,1,74,Unique,1,7,Unique
+492091,1,7421,Unique,1,742,Unique,1,74,Unique,1,7,Unique
+492092,1,7412,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+492093,3,7412; 7421; 7422,Multiple,2,741; 742,Multiple,1,74,Unique,1,7,Unique
+492094,2,7412; 7421,Multiple,2,741; 742,Multiple,1,74,Unique,1,7,Unique
+492095,2,7412; 7421,Multiple,2,741; 742,Multiple,1,74,Unique,1,7,Unique
+492096,2,7412; 7421,Multiple,2,741; 742,Multiple,1,74,Unique,1,7,Unique
+492097,1,7422,Unique,1,742,Unique,1,74,Unique,1,7,Unique
+492098,1,7412,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+493011,1,7232,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493021,1,7231,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493022,1,7231,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493023,1,7231,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493031,1,7231,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493041,1,7233,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493042,1,7233,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493043,1,7233,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493051,1,7231,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493052,1,7231,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493053,2,7231; 7412,Multiple,2,723; 741,Multiple,2,72; 74,Multiple,1,7,Unique
+493091,1,7234,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493092,1,7231,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+493093,1,7231,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+499011,1,7412,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+499012,1,7412,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+499021,1,7127,Unique,1,712,Unique,1,71,Unique,1,7,Unique
+499031,1,7412,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+499041,1,7233,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+499043,1,7233,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+499044,1,7233,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+499045,2,7112; 7233,Multiple,2,711; 723,Multiple,2,71; 72,Multiple,1,7,Unique
+499051,1,7413,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+499052,1,7422,Unique,1,742,Unique,1,74,Unique,1,7,Unique
+499061,1,7311,Unique,1,731,Unique,1,73,Unique,1,7,Unique
+499062,1,7311,Unique,1,731,Unique,1,73,Unique,1,7,Unique
+499063,1,7312,Unique,1,731,Unique,1,73,Unique,1,7,Unique
+499064,1,7311,Unique,1,731,Unique,1,73,Unique,1,7,Unique
+499069,1,7311,Unique,1,731,Unique,1,73,Unique,1,7,Unique
+499071,1,9622,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+499081,1,7233,Unique,1,723,Unique,1,72,Unique,1,7,Unique
+499091,1,9623,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+499092,1,7541,Unique,1,754,Unique,1,75,Unique,1,7,Unique
+499093,1,7533,Unique,1,753,Unique,1,75,Unique,1,7,Unique
+499094,1,7222,Unique,1,722,Unique,1,72,Unique,1,7,Unique
+499095,1,7119,Unique,1,711,Unique,1,71,Unique,1,7,Unique
+499096,1,7215,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+499097,1,7412,Unique,1,741,Unique,1,74,Unique,1,7,Unique
+499098,1,9622,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+499099,1,9622,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+511011,3,3122; 3131; 3132,Multiple,2,312; 313,Multiple,1,31,Unique,1,3,Unique
+512011,1,8211,Unique,1,821,Unique,1,82,Unique,1,8,Unique
+512021,1,8212,Unique,1,821,Unique,1,82,Unique,1,8,Unique
+512022,1,8212,Unique,1,821,Unique,1,82,Unique,1,8,Unique
+512023,1,8212,Unique,1,821,Unique,1,82,Unique,1,8,Unique
+512031,1,8211,Unique,1,821,Unique,1,82,Unique,1,8,Unique
+512041,1,7214,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+512091,1,8142,Unique,1,814,Unique,1,81,Unique,1,8,Unique
+512092,1,8219,Unique,1,821,Unique,1,82,Unique,1,8,Unique
+512093,1,8212,Unique,1,821,Unique,1,82,Unique,1,8,Unique
+512099,1,8219,Unique,1,821,Unique,1,82,Unique,1,8,Unique
+513011,1,7512,Unique,1,751,Unique,1,75,Unique,1,7,Unique
+513021,1,7511,Unique,1,751,Unique,1,75,Unique,1,7,Unique
+513022,1,7511,Unique,1,751,Unique,1,75,Unique,1,7,Unique
+513023,1,7511,Unique,1,751,Unique,1,75,Unique,1,7,Unique
+513091,2,7511; 8160,Multiple,2,751; 816,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+513092,2,7513; 8160,Multiple,2,751; 816,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+513093,2,7514; 8160,Multiple,2,751; 816,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+513099,2,7514; 8160,Multiple,2,751; 816,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+514011,1,7223,Unique,1,722,Unique,1,72,Unique,1,7,Unique
+514012,2,3139; 7222,Multiple,2,313; 722,Multiple,2,31; 72,Multiple,2,3; 7,Multiple
+514021,3,7223; 8121; 8142,Multiple,3,722; 812; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514022,3,7221; 7223; 8142,Multiple,2,722; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514023,3,7223; 8121; 8142,Multiple,3,722; 812; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514031,2,7223; 8142,Multiple,2,722; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514032,2,7223; 8142,Multiple,2,722; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514033,2,7223; 8142,Multiple,2,722; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514034,2,7223; 8142,Multiple,2,722; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514035,2,7223; 8142,Multiple,2,722; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514041,1,7223,Unique,1,722,Unique,1,72,Unique,1,7,Unique
+514051,2,3135; 8121,Multiple,2,313; 812,Multiple,2,31; 81,Multiple,2,3; 8,Multiple
+514052,1,8121,Unique,1,812,Unique,1,81,Unique,1,8,Unique
+514061,1,7222,Unique,1,722,Unique,1,72,Unique,1,7,Unique
+514062,1,7222,Unique,1,722,Unique,1,72,Unique,1,7,Unique
+514071,1,7211,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+514072,2,7211; 8142,Multiple,2,721; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+514081,1,7223,Unique,1,722,Unique,1,72,Unique,1,7,Unique
+514111,1,7222,Unique,1,722,Unique,1,72,Unique,1,7,Unique
+514121,1,7212,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+514122,1,7212,Unique,1,721,Unique,1,72,Unique,1,7,Unique
+514191,2,8121; 8142,Multiple,2,812; 814,Multiple,1,81,Unique,1,8,Unique
+514192,2,7213; 7222,Multiple,2,721; 722,Multiple,1,72,Unique,1,7,Unique
+514193,2,8122; 8142,Multiple,2,812; 814,Multiple,1,81,Unique,1,8,Unique
+514194,1,7224,Unique,1,722,Unique,1,72,Unique,1,7,Unique
+514199,3,7221; 7223; 8142,Multiple,2,722; 814,Multiple,2,72; 81,Multiple,2,7; 8,Multiple
+515111,1,7321,Unique,1,732,Unique,1,73,Unique,1,7,Unique
+515112,1,7322,Unique,1,732,Unique,1,73,Unique,1,7,Unique
+515113,1,7323,Unique,1,732,Unique,1,73,Unique,1,7,Unique
+516011,1,8157,Unique,1,815,Unique,1,81,Unique,1,8,Unique
+516021,1,9121,Unique,1,912,Unique,1,91,Unique,1,9,Unique
+516031,1,8153,Unique,1,815,Unique,1,81,Unique,1,8,Unique
+516041,3,7318; 7533; 7536,Multiple,2,731; 753,Multiple,2,73; 75,Multiple,1,7,Unique
+516042,1,8156,Unique,1,815,Unique,1,81,Unique,1,8,Unique
+516051,1,7533,Unique,1,753,Unique,1,75,Unique,1,7,Unique
+516052,1,7531,Unique,1,753,Unique,1,75,Unique,1,7,Unique
+516061,1,8154,Unique,1,815,Unique,1,81,Unique,1,8,Unique
+516062,1,7532,Unique,1,753,Unique,1,75,Unique,1,7,Unique
+516063,1,8152,Unique,1,815,Unique,1,81,Unique,1,8,Unique
+516064,1,8151,Unique,1,815,Unique,1,81,Unique,1,8,Unique
+516091,1,8181,Unique,1,818,Unique,1,81,Unique,1,8,Unique
+516092,1,7532,Unique,1,753,Unique,1,75,Unique,1,7,Unique
+516093,1,7534,Unique,1,753,Unique,1,75,Unique,1,7,Unique
+516099,3,7535; 8155; 8159,Multiple,2,753; 815,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+517011,1,7522,Unique,1,752,Unique,1,75,Unique,1,7,Unique
+517021,1,7522,Unique,1,752,Unique,1,75,Unique,1,7,Unique
+517031,1,7522,Unique,1,752,Unique,1,75,Unique,1,7,Unique
+517032,1,7522,Unique,1,752,Unique,1,75,Unique,1,7,Unique
+517041,1,8172,Unique,1,817,Unique,1,81,Unique,1,8,Unique
+517042,1,7523,Unique,1,752,Unique,1,75,Unique,1,7,Unique
+517099,1,7317,Unique,1,731,Unique,1,73,Unique,1,7,Unique
+518011,1,3131,Unique,1,313,Unique,1,31,Unique,1,3,Unique
+518012,1,3131,Unique,1,313,Unique,1,31,Unique,1,3,Unique
+518013,1,3131,Unique,1,313,Unique,1,31,Unique,1,3,Unique
+518021,1,8182,Unique,1,818,Unique,1,81,Unique,1,8,Unique
+518031,1,3132,Unique,1,313,Unique,1,31,Unique,1,3,Unique
+518091,1,3133,Unique,1,313,Unique,1,31,Unique,1,3,Unique
+518092,1,3134,Unique,1,313,Unique,1,31,Unique,1,3,Unique
+518093,1,3134,Unique,1,313,Unique,1,31,Unique,1,3,Unique
+518099,2,3132; 8114,Multiple,2,313; 811,Multiple,2,31; 81,Multiple,2,3; 8,Multiple
+519011,1,8131,Unique,1,813,Unique,1,81,Unique,1,8,Unique
+519012,2,7513; 8131,Multiple,2,751; 813,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+519021,4,8112; 8114; 8141; 8181,Multiple,3,811; 814; 818,Multiple,1,81,Unique,1,8,Unique
+519022,2,7224; 7315,Multiple,2,722; 731,Multiple,2,72; 73,Multiple,1,7,Unique
+519023,2,8114; 8181,Multiple,2,811; 818,Multiple,1,81,Unique,1,8,Unique
+519031,2,7315; 7532,Multiple,2,731; 753,Multiple,2,73; 75,Multiple,1,7,Unique
+519032,1,8114,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+519041,4,7516; 8141; 8160; 8181,Multiple,4,751; 814; 816; 818,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+519051,3,7521; 8141; 8181,Multiple,3,752; 814; 818,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+519061,1,7543,Unique,1,754,Unique,1,75,Unique,1,7,Unique
+519071,1,7313,Unique,1,731,Unique,1,73,Unique,1,7,Unique
+519081,1,3214,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+519082,1,3214,Unique,1,321,Unique,1,32,Unique,1,3,Unique
+519083,1,7549,Unique,1,754,Unique,1,75,Unique,1,7,Unique
+519111,1,8183,Unique,1,818,Unique,1,81,Unique,1,8,Unique
+519121,2,7132; 8122,Multiple,2,713; 812,Multiple,2,71; 81,Multiple,2,7; 8,Multiple
+519122,1,7132,Unique,1,713,Unique,1,71,Unique,1,7,Unique
+519123,1,7316,Unique,1,731,Unique,1,73,Unique,1,7,Unique
+519141,1,8189,Unique,1,818,Unique,1,81,Unique,1,8,Unique
+519151,1,8132,Unique,1,813,Unique,1,81,Unique,1,8,Unique
+519191,3,7521; 8143; 8189,Multiple,3,752; 814; 818,Multiple,2,75; 81,Multiple,2,7; 8,Multiple
+519192,3,8112; 8122; 8171,Multiple,3,811; 812; 817,Multiple,1,81,Unique,1,8,Unique
+519193,2,8160; 8189,Multiple,2,816; 818,Multiple,1,81,Unique,1,8,Unique
+519194,2,7316; 8212,Multiple,2,731; 821,Multiple,2,73; 82,Multiple,2,7; 8,Multiple
+519195,6,7314; 7315; 7516; 8131; 8141; 8181,Multiple,5,731; 751; 813; 814; 818,Multiple,3,73; 75; 81,Multiple,2,7; 8,Multiple
+519196,2,8143; 8171,Multiple,2,814; 817,Multiple,1,81,Unique,1,8,Unique
+519197,1,8141,Unique,1,814,Unique,1,81,Unique,1,8,Unique
+519198,1,9329,Unique,1,932,Unique,1,93,Unique,1,9,Unique
+519199,1,9329,Unique,1,932,Unique,1,93,Unique,1,9,Unique
+531011,1,9333,Unique,1,933,Unique,1,93,Unique,1,9,Unique
+531021,1,9333,Unique,1,933,Unique,1,93,Unique,1,9,Unique
+531031,17,3151; 3152; 3153; 3154; 3257; 5111; 5112; 5245; 8311; 8312; 8321; 8322; 8331; 8332; 8343; 8344; 9611,Multiple,9,315; 325; 511; 524; 831; 832; 833; 834; 961,Multiple,6,31; 32; 51; 52; 83; 96,Multiple,4,3; 5; 8; 9,Multiple
+532011,1,3153,Unique,1,315,Unique,1,31,Unique,1,3,Unique
+532012,1,3153,Unique,1,315,Unique,1,31,Unique,1,3,Unique
+532021,1,3154,Unique,1,315,Unique,1,31,Unique,1,3,Unique
+532022,5,3151; 3152; 3153; 3154; 3155,Multiple,1,315,Unique,1,31,Unique,1,3,Unique
+532031,1,5111,Unique,1,511,Unique,1,51,Unique,1,5,Unique
+533011,1,8322,Unique,1,832,Unique,1,83,Unique,1,8,Unique
+533021,1,8331,Unique,1,833,Unique,1,83,Unique,1,8,Unique
+533022,1,8331,Unique,1,833,Unique,1,83,Unique,1,8,Unique
+533031,1,8322,Unique,1,832,Unique,1,83,Unique,1,8,Unique
+533032,1,8332,Unique,1,833,Unique,1,83,Unique,1,8,Unique
+533033,1,8322,Unique,1,832,Unique,1,83,Unique,1,8,Unique
+533041,1,8322,Unique,1,832,Unique,1,83,Unique,1,8,Unique
+533099,1,8321,Unique,1,832,Unique,1,83,Unique,1,8,Unique
+534011,1,8311,Unique,1,831,Unique,1,83,Unique,1,8,Unique
+534012,1,8311,Unique,1,831,Unique,1,83,Unique,1,8,Unique
+534013,1,8311,Unique,1,831,Unique,1,83,Unique,1,8,Unique
+534021,1,8312,Unique,1,831,Unique,1,83,Unique,1,8,Unique
+534031,1,8312,Unique,1,831,Unique,1,83,Unique,1,8,Unique
+534041,2,8311; 8331,Multiple,2,831; 833,Multiple,1,83,Unique,1,8,Unique
+534099,1,8312,Unique,1,831,Unique,1,83,Unique,1,8,Unique
+535011,1,8350,Unique,1,835,Unique,1,83,Unique,1,8,Unique
+535021,1,3152,Unique,1,315,Unique,1,31,Unique,1,3,Unique
+535022,1,8350,Unique,1,835,Unique,1,83,Unique,1,8,Unique
+535031,1,3151,Unique,1,315,Unique,1,31,Unique,1,3,Unique
+536011,1,8343,Unique,1,834,Unique,1,83,Unique,1,8,Unique
+536021,1,9629,Unique,1,962,Unique,1,96,Unique,1,9,Unique
+536031,1,5245,Unique,1,524,Unique,1,52,Unique,1,5,Unique
+536041,1,3119,Unique,1,311,Unique,1,31,Unique,1,3,Unique
+536051,1,3257,Unique,1,325,Unique,1,32,Unique,1,3,Unique
+536061,2,5111; 5112,Multiple,1,511,Unique,1,51,Unique,1,5,Unique
+536099,2,9331; 9332,Multiple,1,933,Unique,1,93,Unique,1,9,Unique
+537011,1,8189,Unique,1,818,Unique,1,81,Unique,1,8,Unique
+537021,1,8343,Unique,1,834,Unique,1,83,Unique,1,8,Unique
+537031,1,8342,Unique,1,834,Unique,1,83,Unique,1,8,Unique
+537032,2,8111; 8342,Multiple,2,811; 834,Multiple,2,81; 83,Multiple,1,8,Unique
+537033,1,8111,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+537041,1,8343,Unique,1,834,Unique,1,83,Unique,1,8,Unique
+537051,1,8344,Unique,1,834,Unique,1,83,Unique,1,8,Unique
+537061,2,9112; 9122,Multiple,2,911; 912,Multiple,1,91,Unique,1,9,Unique
+537062,3,9329; 9333; 9624,Multiple,3,932; 933; 962,Multiple,2,93; 96,Multiple,1,9,Unique
+537063,1,9329,Unique,1,932,Unique,1,93,Unique,1,9,Unique
+537064,1,9321,Unique,1,932,Unique,1,93,Unique,1,9,Unique
+537071,1,3134,Unique,1,313,Unique,1,31,Unique,1,3,Unique
+537072,2,3132; 3134,Multiple,1,313,Unique,1,31,Unique,1,3,Unique
+537073,1,8113,Unique,1,811,Unique,1,81,Unique,1,8,Unique
+537081,2,9611; 9612,Multiple,1,961,Unique,1,96,Unique,1,9,Unique
+537111,1,8311,Unique,1,831,Unique,1,83,Unique,1,8,Unique
+537121,1,9333,Unique,1,933,Unique,1,93,Unique,1,9,Unique
+537199,2,9331; 9332,Multiple,1,933,Unique,1,93,Unique,1,9,Unique
+551011,1,0110,Unique,1,011,Unique,1,01,Unique,1,0,Unique
+551012,1,0110,Unique,1,011,Unique,1,01,Unique,1,0,Unique
+551013,1,0110,Unique,1,011,Unique,1,01,Unique,1,0,Unique
+551014,1,0110,Unique,1,011,Unique,1,01,Unique,1,0,Unique
+551015,1,0110,Unique,1,011,Unique,1,01,Unique,1,0,Unique
+551016,1,0110,Unique,1,011,Unique,1,01,Unique,1,0,Unique
+551017,1,0110,Unique,1,011,Unique,1,01,Unique,1,0,Unique
+551019,1,0110,Unique,1,011,Unique,1,01,Unique,1,0,Unique
+552011,1,0210,Unique,1,021,Unique,1,02,Unique,1,0,Unique
+552012,1,0210,Unique,1,021,Unique,1,02,Unique,1,0,Unique
+552013,1,0210,Unique,1,021,Unique,1,02,Unique,1,0,Unique
+553011,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
+553012,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
+553013,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
+553014,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
+553015,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
+553016,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
+553017,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
+553018,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
+553019,1,0310,Unique,1,031,Unique,1,03,Unique,1,0,Unique
