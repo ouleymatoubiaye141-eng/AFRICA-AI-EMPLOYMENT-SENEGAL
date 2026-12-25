@@ -1,0 +1,1017 @@
+﻿O*NET-SOC Code,Title,Title_FR
+11-1011.00,Chief Executives,Directeurs généraux
+11-1011.03,Chief Sustainability Officers,Directeurs du développement durable
+11-1021.00,General and Operations Managers,Directeurs généraux et responsables des opérations
+11-1031.00,Legislators,Legislators
+11-2011.00,Advertising and Promotions Managers,Responsables de la publicité et des promotions
+11-2021.00,Marketing Managers,Responsables marketing
+11-2022.00,Sales Managers,Responsables des ventes
+11-2032.00,Public Relations Managers,Responsables des relations publiques
+11-2033.00,Fundraising Managers,Responsables de la collecte de fonds
+11-3012.00,Administrative Services Managers,Administratif Services Responsables
+11-3013.00,Facilities Managers,Facilities Responsables
+11-3013.01,Security Managers,Sécurité Responsables
+11-3021.00,Computer and Information Systems Managers,Responsables des systèmes informatiques et d'information
+11-3031.00,Financial Managers,Directeurs financiers
+11-3031.01,Treasurers and Controllers,Trésoriers et contrôleurs financiers
+11-3031.03,Investment Fund Managers,Gestionnaires de fonds d'investissement
+11-3051.00,Industrial Production Managers,Responsables de la production industrielle
+11-3051.01,Quality Control Systems Managers,Responsables des systèmes de contrôle qualité
+11-3051.02,Geothermal Production Managers,Géothermie Production Responsables
+11-3051.03,Biofuels Production Managers,Biocarburants Production Responsables
+11-3051.04,Biomass Power Plant Managers,Biomasse Énergie Plant Responsables
+11-3051.06,Hydroelectric Production Managers,Hydroélectrique Production Responsables
+11-3061.00,Purchasing Managers,Responsables des achats
+11-3071.00,"Transportation, Storage, and Distribution Managers","Responsables du transport, du stockage et de la distribution"
+11-3071.04,Supply Chain Managers,Responsables de la chaîne d'approvisionnement
+11-3111.00,Compensation and Benefits Managers,Responsables de la rémunération et des avantages sociaux
+11-3121.00,Human Resources Managers,Responsables des ressources humaines
+11-3131.00,Training and Development Managers,Responsables de la formation et du développement
+11-9013.00,"Farmers, Ranchers, and Other Agricultural Managers","Agriculteurs, Éleveurs et Autres Responsables agricoles"
+11-9021.00,Construction Managers,Directeurs de travaux
+11-9031.00,"Education and Childcare Administrators, Preschool and Daycare","Éducation et Garde d'enfants Administrateurs, Préscolaire et Daycare"
+11-9032.00,"Education Administrators, Kindergarten through Secondary","Éducation Administrateurs, Maternelle through Secondaire"
+11-9033.00,"Education Administrators, Postsecondary","Éducation Administrateurs, Postsecondaire"
+11-9039.00,"Education Administrators, All Other","Éducation Administrateurs, Autres"
+11-9041.00,Architectural and Engineering Managers,Architectural et Ingénieuring Responsables
+11-9041.01,Biofuels/Biodiesel Technology and Product Development Managers,Biocarburants/Biodiesel Technologie et Product Développement Responsables
+11-9051.00,Food Service Managers,Responsables de la restauration
+11-9071.00,Gambling Managers,Gambling Responsables
+11-9072.00,"Entertainment and Recreation Managers, Except Gambling",Entertainment et Recreation Responsables (sauf Gambling
+11-9081.00,Lodging Managers,Directeurs d'hébergement
+11-9111.00,Medical and Health Services Managers,Responsables des services médicaux et de santé
+11-9121.00,Natural Sciences Managers,Responsables des sciences naturelles
+11-9121.01,Clinical Research Coordinators,Clinical Recherche Coordinateurs
+11-9121.02,Water Resource Specialists,Eau Resource Spécialistes
+11-9131.00,Postmasters and Mail Superintendents,Postmasters et Mail Superintendents
+11-9141.00,"Property, Real Estate, and Community Association Managers","Biens, Immobilier et Communautaire Association Responsables"
+11-9151.00,Social and Community Service Managers,Social et Communautaire Service Responsables
+11-9161.00,Emergency Management Directors,Urgence Gestion Directeurs
+11-9171.00,Funeral Home Managers,Funeral Home Responsables
+11-9179.00,"Personal Service Managers, All Other",Personnel Service Autres responsables
+11-9179.01,Fitness and Wellness Coordinators,Fitness et Wellness Coordinateurs
+11-9179.02,Spa Managers,Spa Responsables
+11-9199.00,"Managers, All Other",Autres responsables
+11-9199.01,Regulatory Affairs Managers,Regulatory Affairs Responsables
+11-9199.02,Compliance Managers,Conformité Responsables
+11-9199.08,Loss Prevention Managers,Loss Prevention Responsables
+11-9199.09,Wind Energy Operations Managers,Éolien Énergie Opérations Responsables
+11-9199.10,Wind Energy Development Managers,Éolien Énergie Développement Responsables
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,Brownfield Redevelopment Spécialistes et Site Responsables
+13-1011.00,"Agents and Business Managers of Artists, Performers, and Athletes","Agents et Entreprise Responsables de Artistes, Performers et Athletes"
+13-1021.00,"Buyers and Purchasing Agents, Farm Products","Acheteurs et Achats Agents, Farm Products"
+13-1022.00,"Wholesale and Retail Buyers, Except Farm Products",Gros et Détail Acheteurs (sauf Farm Products
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products","Achats Agents (sauf Gros, Détail et Farm Products"
+13-1031.00,"Claims Adjusters, Examiners, and Investigators","Sinistres Adjusters, Examiners et Investigators"
+13-1032.00,"Insurance Appraisers, Auto Damage","Assurance Appraisers, Auto Damage"
+13-1041.00,Compliance Officers,Conformité Bureaurs
+13-1041.01,Environmental Compliance Inspectors,Environnemental Conformité Inspecteurs
+13-1041.03,Equal Opportunity Representatives and Officers,Equal Opportunity Représentants et Bureaurs
+13-1041.04,Government Property Inspectors and Investigators,Government Biens Inspecteurs et Investigators
+13-1041.06,Coroners,Coroners
+13-1041.07,Regulatory Affairs Specialists,Regulatory Affairs Spécialistes
+13-1041.08,Customs Brokers,Customs Brokers
+13-1051.00,Cost Estimators,Cost Estimators
+13-1071.00,Human Resources Specialists,Ressources humaines Spécialistes
+13-1074.00,Farm Labor Contractors,Farm Labor Contractors
+13-1075.00,Labor Relations Specialists,Labor Relations Spécialistes
+13-1081.00,Logisticians,logisticiens
+13-1081.01,Logistics Engineers,Logistique Ingénieurs
+13-1081.02,Logistics Analysts,Logistique Analystees
+13-1082.00,Project Management Specialists,Spécialistes en gestion de projet
+13-1111.00,Management Analysts,Analystes en gestion
+13-1121.00,"Meeting, Convention, and Event Planners","Meeting, Convention et Event Planners"
+13-1131.00,Fundraisers,Fundraisers
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists","Rémunération, Avantages sociaux et Job Analysis Spécialistes"
+13-1151.00,Training and Development Specialists,Formation et Développement Spécialistes
+13-1161.00,Market Research Analysts and Marketing Specialists,Market Recherche Analystees et Marketing Spécialistes
+13-1161.01,Search Marketing Strategists,Search Marketing Strategists
+13-1199.00,"Business Operations Specialists, All Other","Opérations commerciales Spécialistes, Autres"
+13-1199.04,Business Continuity Planners,Entreprise Continuity Planners
+13-1199.05,Sustainability Specialists,Développement durable Spécialistes
+13-1199.06,Online Merchants,Online Merchants
+13-1199.07,Security Management Specialists,Sécurité Gestion Spécialistes
+13-2011.00,Accountants and Auditors,Comptables et auditeurs
+13-2022.00,Appraisers of Personal and Business Property,Appraisers de Personnel et Entreprise Biens
+13-2023.00,Appraisers and Assessors of Real Estate,Appraisers et Assessors de Immobilier
+13-2031.00,Budget Analysts,Budget Analystees
+13-2041.00,Credit Analysts,Crédit Analystees
+13-2051.00,Financial and Investment Analysts,Financier et investissement Analystees
+13-2052.00,Personal Financial Advisors,Personnel Financier Advisors
+13-2053.00,Insurance Underwriters,Assurance Underwriters
+13-2054.00,Financial Risk Specialists,Financier Risk Spécialistes
+13-2061.00,Financial Examiners,Financier Examiners
+13-2071.00,Credit Counselors,Crédit Counselors
+13-2072.00,Loan Officers,Prêt Bureaurs
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",Tax Examiners et Collectors et Revenue Agents
+13-2082.00,Tax Preparers,Tax Preparers
+13-2099.00,"Financial Specialists, All Other","Financier Spécialistes, Autres"
+13-2099.01,Financial Quantitative Analysts,Financier Quantitative Analystees
+13-2099.04,"Fraud Examiners, Investigators and Analysts","Fraud Examiners, Investigators et Analystees"
+15-1211.00,Computer Systems Analysts,Informatique Analystees systèmes
+15-1211.01,Health Informatics Specialists,Santé Informatics Spécialistes
+15-1212.00,Information Security Analysts,Information Sécurité Analystees
+15-1221.00,Computer and Information Research Scientists,Informatique et Information Recherche Scientifiques
+15-1231.00,Computer Network Support Specialists,Informatique Réseau Support Spécialistes
+15-1232.00,Computer User Support Specialists,Informatique User Support Spécialistes
+15-1241.00,Computer Network Architects,Informatique Réseau Architects
+15-1241.01,Telecommunications Engineering Specialists,Telecommunications Ingénieuring Spécialistes
+15-1242.00,Database Administrators,Base de données Administrateurs
+15-1243.00,Database Architects,Base de données Architects
+15-1243.01,Data Warehousing Specialists,Données Warehousing Spécialistes
+15-1244.00,Network and Computer Systems Administrators,Réseau et Informatique Systèmes Administrateurs
+15-1251.00,Computer Programmers,Informatique Programmeurs
+15-1252.00,Software Developers,Logiciel Développeurs
+15-1253.00,Software Quality Assurance Analysts and Testers,Logiciel Qualité Assurance Analystees et Testers
+15-1254.00,Web Developers,Web Développeurs
+15-1255.00,Web and Digital Interface Designers,Web et Digital Interface Concepteurs
+15-1255.01,Video Game Designers,Video Game Concepteurs
+15-1299.00,"Computer Occupations, All Other","Informatique Occupations, Autres"
+15-1299.01,Web Administrators,Web Administrateurs
+15-1299.02,Geographic Information Systems Technologists and Technicians,Geographic Information Systèmes Technologues et Techniciens
+15-1299.03,Document Management Specialists,Document Gestion Spécialistes
+15-1299.04,Penetration Testers,Penetration Testers
+15-1299.05,Information Security Engineers,Information Sécurité Ingénieurs
+15-1299.06,Digital Forensics Analysts,Digital Forensics Analystees
+15-1299.07,Blockchain Engineers,Blockchain Ingénieurs
+15-1299.08,Computer Systems Engineers/Architects,Informatique Systèmes Ingénieurs/Architects
+15-1299.09,Information Technology Project Managers,Information Technologie Project Responsables
+15-2011.00,Actuaries,Actuaries
+15-2021.00,Mathematicians,Mathematicians
+15-2031.00,Operations Research Analysts,Opérations Recherche Analystees
+15-2041.00,Statisticians,Statisticians
+15-2041.01,Biostatisticians,Biostatisticians
+15-2051.00,Data Scientists,Données Scientifiques
+15-2051.01,Business Intelligence Analysts,Entreprise Intelligence Analystees
+15-2051.02,Clinical Data Managers,Clinical Données Responsables
+15-2099.00,"Mathematical Science Occupations, All Other","Mathematical Science Occupations, Autres"
+15-2099.01,Bioinformatics Technicians,Bioinformatics Techniciens
+17-1011.00,"Architects, Except Landscape and Naval",Architects (sauf Letscape et Naval
+17-1012.00,Landscape Architects,Letscape Architects
+17-1021.00,Cartographers and Photogrammetrists,Cartographers et Photogrammetrists
+17-1022.00,Surveyors,Géomètres
+17-1022.01,Geodetic Surveyors,Geodetic Géomètres
+17-2011.00,Aerospace Engineers,Aerospace Ingénieurs
+17-2021.00,Agricultural Engineers,Agricole Ingénieurs
+17-2031.00,Bioengineers and Biomedical Engineers,Bioengineers et Biomedical Ingénieurs
+17-2041.00,Chemical Engineers,Chemical Ingénieurs
+17-2051.00,Civil Engineers,Civil Ingénieurs
+17-2051.01,Transportation Engineers,Transport Ingénieurs
+17-2051.02,Water/Wastewater Engineers,Eau/Déchetswater Ingénieurs
+17-2061.00,Computer Hardware Engineers,Informatique Hardware Ingénieurs
+17-2071.00,Electrical Engineers,Électrique Ingénieurs
+17-2072.00,"Electronics Engineers, Except Computer",Électronique Ingénieurs (sauf Informatique
+17-2072.01,Radio Frequency Identification Device Specialists,Radio Frequency Identification Device Spécialistes
+17-2081.00,Environmental Engineers,Environnemental Ingénieurs
+17-2111.00,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",Santé et Sécurité Ingénieurs (sauf Mines Sécurité Ingénieurs et Inspecteurs
+17-2111.02,Fire-Prevention and Protection Engineers,Fire-Prevention et Protection Ingénieurs
+17-2112.00,Industrial Engineers,Industriel Ingénieurs
+17-2112.01,Human Factors Engineers and Ergonomists,Humain Factors Ingénieurs et Ergonomists
+17-2112.02,Validation Engineers,Validation Ingénieurs
+17-2112.03,Manufacturing Engineers,Manufacturing Ingénieurs
+17-2121.00,Marine Engineers and Naval Architects,Marine Ingénieurs et Naval Architects
+17-2131.00,Materials Engineers,Materials Ingénieurs
+17-2141.00,Mechanical Engineers,Mécanicienal Ingénieurs
+17-2141.01,Fuel Cell Engineers,Fuel Cell Ingénieurs
+17-2141.02,Automotive Engineers,Automotive Ingénieurs
+17-2151.00,"Mining and Geological Engineers, Including Mining Safety Engineers","Mines et Géologique Ingénieurs, Including Mines Sécurité Ingénieurs"
+17-2161.00,Nuclear Engineers,Nuclear Ingénieurs
+17-2171.00,Petroleum Engineers,Pétrole Ingénieurs
+17-2199.00,"Engineers, All Other","Ingénieurs, Autres"
+17-2199.03,"Energy Engineers, Except Wind and Solar",Énergie Ingénieurs (sauf Éolien et Solaire
+17-2199.05,Mechatronics Engineers,Mechatronics Ingénieurs
+17-2199.06,Microsystems Engineers,Microsystems Ingénieurs
+17-2199.07,Photonics Engineers,Photonics Ingénieurs
+17-2199.08,Robotics Engineers,Robotics Ingénieurs
+17-2199.09,Nanosystems Engineers,Nanosystems Ingénieurs
+17-2199.10,Wind Energy Engineers,Éolien Énergie Ingénieurs
+17-2199.11,Solar Energy Systems Engineers,Solaire Énergie Systèmes Ingénieurs
+17-3011.00,Architectural and Civil Drafters,Architectural et Civil Drafters
+17-3012.00,Electrical and Electronics Drafters,Électrique et Électronique Drafters
+17-3013.00,Mechanical Drafters,Mécanicienal Drafters
+17-3019.00,"Drafters, All Other","Drafters, Autres"
+17-3021.00,Aerospace Engineering and Operations Technologists and Technicians,Aerospace Ingénieuring et Opérations Technologues et Techniciens
+17-3022.00,Civil Engineering Technologists and Technicians,Civil Ingénieuring Technologues et Techniciens
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,Électrique et Electronic Ingénieuring Technologues et Techniciens
+17-3024.00,Electro-Mechanical and Mechatronics Technologists and Technicians,Electro-Mécanicienal et Mechatronics Technologues et Techniciens
+17-3024.01,Robotics Technicians,Robotics Techniciens
+17-3025.00,Environmental Engineering Technologists and Technicians,Environnemental Ingénieuring Technologues et Techniciens
+17-3026.00,Industrial Engineering Technologists and Technicians,Industriel Ingénieuring Technologues et Techniciens
+17-3026.01,Nanotechnology Engineering Technologists and Technicians,Nanotechnology Ingénieuring Technologues et Techniciens
+17-3027.00,Mechanical Engineering Technologists and Technicians,Mécanicienal Ingénieuring Technologues et Techniciens
+17-3027.01,Automotive Engineering Technicians,Automotive Ingénieuring Techniciens
+17-3028.00,Calibration Technologists and Technicians,Calibration Technologues et Techniciens
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other","Ingénieuring Technologues et Techniciens (sauf Drafters, Autres"
+17-3029.01,Non-Destructive Testing Specialists,Non-Destructive Testing Spécialistes
+17-3029.08,Photonics Technicians,Photonics Techniciens
+17-3031.00,Surveying and Mapping Technicians,Surveying et Mapping Techniciens
+19-1011.00,Animal Scientists,Animal Scientifiques
+19-1012.00,Food Scientists and Technologists,Alimentaire Scientifiques et Technologues
+19-1013.00,Soil and Plant Scientists,Soil et Plant Scientifiques
+19-1021.00,Biochemists and Biophysicists,Biochemists et Biophysicists
+19-1022.00,Microbiologists,Microbiologists
+19-1023.00,Zoologists and Wildlife Biologists,Zoologists et Wildlife Biologists
+19-1029.00,"Biological Scientists, All Other","Biologique Scientifiques, Autres"
+19-1029.01,Bioinformatics Scientists,Bioinformatics Scientifiques
+19-1029.02,Molecular and Cellular Biologists,Molecular et Cellular Biologists
+19-1029.03,Geneticists,Geneticists
+19-1029.04,Biologists,Biologists
+19-1031.00,Conservation Scientists,Conservation Scientifiques
+19-1031.02,Range Managers,Range Responsables
+19-1031.03,Park Naturalists,Park Naturalists
+19-1032.00,Foresters,Foresters
+19-1041.00,Epidemiologists,Epidemiologists
+19-1042.00,"Medical Scientists, Except Epidemiologists",Médical Scientifiques (sauf Epidemiologists
+19-1099.00,"Life Scientists, All Other","Life Scientifiques, Autres"
+19-2011.00,Astronomers,Astronomers
+19-2012.00,Physicists,Physicists
+19-2021.00,Atmospheric and Space Scientists,Atmospheric et Space Scientifiques
+19-2031.00,Chemists,Chimistes
+19-2032.00,Materials Scientists,Materials Scientifiques
+19-2041.00,"Environmental Scientists and Specialists, Including Health","Environnemental Scientifiques et Spécialistes, Including Santé"
+19-2041.01,Climate Change Policy Analysts,Climate Change Contrat Analystees
+19-2041.02,Environmental Restoration Planners,Environnemental Restoration Planners
+19-2041.03,Industrial Ecologists,Industriel Ecologists
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Géoscientifiques (sauf Hydrologists et Geographers
+19-2043.00,Hydrologists,Hydrologists
+19-2099.00,"Physical Scientists, All Other","Physique Scientifiques, Autres"
+19-2099.01,Remote Sensing Scientists and Technologists,Remote Sensing Scientifiques et Technologues
+19-3011.00,Economists,Economists
+19-3011.01,Environmental Economists,Environnemental Economists
+19-3022.00,Survey Researchers,Survey Rechercheers
+19-3032.00,Industrial-Organizational Psychologists,Industriel-Organizational Psychologists
+19-3033.00,Clinical and Counseling Psychologists,Clinical et Counseling Psychologists
+19-3034.00,School Psychologists,Scolaire Psychologists
+19-3039.00,"Psychologists, All Other","Psychologists, Autres"
+19-3039.02,Neuropsychologists,Neuropsychologists
+19-3039.03,Clinical Neuropsychologists,Clinical Neuropsychologists
+19-3041.00,Sociologists,Sociologists
+19-3051.00,Urban and Regional Planners,Urban et Regional Planners
+19-3091.00,Anthropologists and Archeologists,Anthropologists et Archeologists
+19-3092.00,Geographers,Geographers
+19-3093.00,Historians,Historians
+19-3094.00,Political Scientists,Political Scientifiques
+19-3099.00,"Social Scientists and Related Workers, All Other","Social Scientifiques et Related Travailleurs, Autres"
+19-3099.01,Transportation Planners,Transport Planners
+19-4012.00,Agricultural Technicians,Agricole Techniciens
+19-4012.01,Precision Agriculture Technicians,Precision Agriculture Techniciens
+19-4013.00,Food Science Technicians,Alimentaire Science Techniciens
+19-4021.00,Biological Technicians,Biologique Techniciens
+19-4031.00,Chemical Technicians,Chemical Techniciens
+19-4042.00,"Environmental Science and Protection Technicians, Including Health","Environnemental Science et Protection Techniciens, Including Santé"
+19-4043.00,"Geological Technicians, Except Hydrologic Technicians",Géologique Techniciens (sauf Hydrologic Techniciens
+19-4044.00,Hydrologic Technicians,Hydrologic Techniciens
+19-4051.00,Nuclear Technicians,Nuclear Techniciens
+19-4051.02,Nuclear Monitoring Technicians,Nuclear Monitoring Techniciens
+19-4061.00,Social Science Research Assistants,Social Science Assistants de recherche
+19-4071.00,Forest and Conservation Technicians,Forest et Conservation Techniciens
+19-4092.00,Forensic Science Technicians,Forensic Science Techniciens
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other","Life, Physique et Social Science Techniciens, Autres"
+19-4099.01,Quality Control Analysts,Qualité Contrôle Analystees
+19-4099.03,Remote Sensing Technicians,Remote Sensing Techniciens
+19-5011.00,Occupational Health and Safety Specialists,Occupational Santé et Sécurité Spécialistes
+19-5012.00,Occupational Health and Safety Technicians,Occupational Santé et Sécurité Techniciens
+21-1011.00,Substance Abuse and Behavioral Disorder Counselors,Substance Abuse et Behavioral Disorder Counselors
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors","Éducational, Guidance et Career Counselors et Advisors"
+21-1013.00,Marriage and Family Therapists,Marriage et Family Thérapeutes
+21-1014.00,Mental Health Counselors,Mental Santé Counselors
+21-1015.00,Rehabilitation Counselors,Rehabilitation Counselors
+21-1019.00,"Counselors, All Other","Counselors, Autres"
+21-1021.00,"Child, Family, and School Social Workers","Child, Family et Scolaire Social Travailleurs"
+21-1022.00,Healthcare Social Workers,Santécare Social Travailleurs
+21-1023.00,Mental Health and Substance Abuse Social Workers,Mental Santé et Substance Abuse Social Travailleurs
+21-1029.00,"Social Workers, All Other","Social Travailleurs, Autres"
+21-1091.00,Health Education Specialists,Santé Éducation Spécialistes
+21-1092.00,Probation Officers and Correctional Treatment Specialists,Probation Bureaurs et Correctional Treatment Spécialistes
+21-1093.00,Social and Human Service Assistants,Social et Humain Service Assistants
+21-1094.00,Community Health Workers,Communautaire Santé Travailleurs
+21-1099.00,"Community and Social Service Specialists, All Other","Communautaire et Social Service Spécialistes, Autres"
+21-2011.00,Clergy,Clergy
+21-2021.00,"Directors, Religious Activities and Education","Directeurs, Religious Activities et Éducation"
+21-2099.00,"Religious Workers, All Other","Religious Travailleurs, Autres"
+23-1011.00,Lawyers,Avocats
+23-1012.00,Judicial Law Clerks,Judicial Law Employés administratifs
+23-1021.00,"Administrative Law Judges, Adjudicators, and Hearing Officers","Administratif Law Juges, Adjudicators et Hearing Bureaurs"
+23-1022.00,"Arbitrators, Mediators, and Conciliators","Arbitrators, Médiastors et Conciliators"
+23-1023.00,"Judges, Magistrate Judges, and Magistrates","Juges, Magistrate Juges et Magistrates"
+23-2011.00,Paralegals and Legal Assistants,Paralegals et Juridique Assistants
+23-2093.00,"Title Examiners, Abstractors, and Searchers","Title Examiners, Abstractors et Searchers"
+23-2099.00,"Legal Support Workers, All Other","Juridique Support Travailleurs, Autres"
+25-1011.00,"Business Teachers, Postsecondary","Entreprise Enseignants, Postsecondaire"
+25-1021.00,"Computer Science Teachers, Postsecondary","Informatique Science Enseignants, Postsecondaire"
+25-1022.00,"Mathematical Science Teachers, Postsecondary","Mathematical Science Enseignants, Postsecondaire"
+25-1031.00,"Architecture Teachers, Postsecondary","Architecture Enseignants, Postsecondaire"
+25-1032.00,"Engineering Teachers, Postsecondary","Ingénieuring Enseignants, Postsecondaire"
+25-1041.00,"Agricultural Sciences Teachers, Postsecondary","Agricole Sciences Enseignants, Postsecondaire"
+25-1042.00,"Biological Science Teachers, Postsecondary","Biologique Science Enseignants, Postsecondaire"
+25-1043.00,"Forestry and Conservation Science Teachers, Postsecondary","Forestry et Conservation Science Enseignants, Postsecondaire"
+25-1051.00,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary","Atmospheric, Earth, Marine et Space Sciences Enseignants, Postsecondaire"
+25-1052.00,"Chemistry Teachers, Postsecondary","Chimistery Enseignants, Postsecondaire"
+25-1053.00,"Environmental Science Teachers, Postsecondary","Environnemental Science Enseignants, Postsecondaire"
+25-1054.00,"Physics Teachers, Postsecondary","Physics Enseignants, Postsecondaire"
+25-1061.00,"Anthropology and Archeology Teachers, Postsecondary","Anthropology et Archeology Enseignants, Postsecondaire"
+25-1062.00,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary","Area, Ethnic et Cultural Studies Enseignants, Postsecondaire"
+25-1063.00,"Economics Teachers, Postsecondary","Economics Enseignants, Postsecondaire"
+25-1064.00,"Geography Teachers, Postsecondary","Geography Enseignants, Postsecondaire"
+25-1065.00,"Political Science Teachers, Postsecondary","Political Science Enseignants, Postsecondaire"
+25-1066.00,"Psychology Teachers, Postsecondary","Psychology Enseignants, Postsecondaire"
+25-1067.00,"Sociology Teachers, Postsecondary","Sociology Enseignants, Postsecondaire"
+25-1069.00,"Social Sciences Teachers, Postsecondary, All Other","Social Sciences Enseignants, Postsecondaire, Autres"
+25-1071.00,"Health Specialties Teachers, Postsecondary","Santé Specialties Enseignants, Postsecondaire"
+25-1072.00,"Nursing Instructors and Teachers, Postsecondary","Nursing Formateurs et Enseignants, Postsecondaire"
+25-1081.00,"Education Teachers, Postsecondary","Éducation Enseignants, Postsecondaire"
+25-1082.00,"Library Science Teachers, Postsecondary","Bibliothèque Science Enseignants, Postsecondaire"
+25-1111.00,"Criminal Justice and Law Enforcement Teachers, Postsecondary","Criminal Justice et Law Enforcement Enseignants, Postsecondaire"
+25-1112.00,"Law Teachers, Postsecondary","Law Enseignants, Postsecondaire"
+25-1113.00,"Social Work Teachers, Postsecondary","Social Work Enseignants, Postsecondaire"
+25-1121.00,"Art, Drama, and Music Teachers, Postsecondary","Art, Drama et Music Enseignants, Postsecondaire"
+25-1122.00,"Communications Teachers, Postsecondary","Communication Enseignants, Postsecondaire"
+25-1123.00,"English Language and Literature Teachers, Postsecondary","English Language et Literature Enseignants, Postsecondaire"
+25-1124.00,"Foreign Language and Literature Teachers, Postsecondary","Foreign Language et Literature Enseignants, Postsecondaire"
+25-1125.00,"History Teachers, Postsecondary","History Enseignants, Postsecondaire"
+25-1126.00,"Philosophy and Religion Teachers, Postsecondary","Philosophy et Religion Enseignants, Postsecondaire"
+25-1192.00,"Family and Consumer Sciences Teachers, Postsecondary","Family et Consumer Sciences Enseignants, Postsecondaire"
+25-1193.00,"Recreation and Fitness Studies Teachers, Postsecondary","Recreation et Fitness Studies Enseignants, Postsecondaire"
+25-1194.00,"Career/Technical Education Teachers, Postsecondary","Career/Technical Éducation Enseignants, Postsecondaire"
+25-1199.00,"Postsecondary Teachers, All Other","Postsecondaire Enseignants, Autres"
+25-2011.00,"Preschool Teachers, Except Special Education",Préscolaire Enseignants (sauf Special Éducation
+25-2012.00,"Kindergarten Teachers, Except Special Education",Maternelle Enseignants (sauf Special Éducation
+25-2021.00,"Elementary School Teachers, Except Special Education",Elementary Scolaire Enseignants (sauf Special Éducation
+25-2022.00,"Middle School Teachers, Except Special and Career/Technical Education",Middle Scolaire Enseignants (sauf Special et Career/Technical Éducation
+25-2023.00,"Career/Technical Education Teachers, Middle School","Career/Technical Éducation Enseignants, Middle Scolaire"
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",Secondaire Scolaire Enseignants (sauf Special et Career/Technical Éducation
+25-2032.00,"Career/Technical Education Teachers, Secondary School","Career/Technical Éducation Enseignants, Secondaire Scolaire"
+25-2051.00,"Special Education Teachers, Preschool","Special Éducation Enseignants, Préscolaire"
+25-2055.00,"Special Education Teachers, Kindergarten","Special Éducation Enseignants, Maternelle"
+25-2056.00,"Special Education Teachers, Elementary School","Special Éducation Enseignants, Elementary Scolaire"
+25-2057.00,"Special Education Teachers, Middle School","Special Éducation Enseignants, Middle Scolaire"
+25-2058.00,"Special Education Teachers, Secondary School","Special Éducation Enseignants, Secondaire Scolaire"
+25-2059.00,"Special Education Teachers, All Other","Special Éducation Enseignants, Autres"
+25-2059.01,Adapted Physical Education Specialists,Adapted Physique Éducation Spécialistes
+25-3011.00,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors","Adult Basic Éducation, Adult Secondaire Éducation et English as a Second Language Formateurs"
+25-3021.00,Self-Enrichment Teachers,Self-Enrichment Enseignants
+25-3031.00,"Substitute Teachers, Short-Term","Substitute Enseignants, Short-Term"
+25-3041.00,Tutors,Tutors
+25-3099.00,"Teachers and Instructors, All Other","Enseignants et Formateurs, Autres"
+25-4011.00,Archivists,Archivists
+25-4012.00,Curators,Curators
+25-4013.00,Museum Technicians and Conservators,Museum Techniciens et Conservators
+25-4022.00,Librarians and Media Collections Specialists,Bibliothécaires et Médias Collections Spécialistes
+25-4031.00,Library Technicians,Bibliothèque Techniciens
+25-9021.00,Farm and Home Management Educators,Farm et Home Gestion Educators
+25-9031.00,Instructional Coordinators,Instructional Coordinateurs
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education","Teaching Assistants, Préscolaire, Elementary, Middle et Secondaire Scolaire (sauf Special Éducation"
+25-9043.00,"Teaching Assistants, Special Education","Teaching Assistants, Special Éducation"
+25-9044.00,"Teaching Assistants, Postsecondary","Teaching Assistants, Postsecondaire"
+25-9049.00,"Teaching Assistants, All Other","Teaching Assistants, Autres"
+25-9099.00,"Educational Instruction and Library Workers, All Other","Éducational Instruction et Bibliothèque Travailleurs, Autres"
+27-1011.00,Art Directors,Art Directeurs
+27-1012.00,Craft Artists,Craft Artistes
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators","Fine Artistes, Including Painters, Sculptors et Illustrators"
+27-1014.00,Special Effects Artists and Animators,Special Effects Artistes et Animators
+27-1019.00,"Artists and Related Workers, All Other","Artistes et Related Travailleurs, Autres"
+27-1021.00,Commercial and Industrial Designers,Commercial et Industriel Concepteurs
+27-1022.00,Fashion Designers,Fashion Concepteurs
+27-1023.00,Floral Designers,Floral Concepteurs
+27-1024.00,Graphic Designers,Graphic Concepteurs
+27-1025.00,Interior Designers,Interior Concepteurs
+27-1026.00,Merchandise Displayers and Window Trimmers,Merchetise Displayers et Éolienow Trimmers
+27-1027.00,Set and Exhibit Designers,Set et Exhibit Concepteurs
+27-1029.00,"Designers, All Other","Concepteurs, Autres"
+27-2011.00,Actors,Actors
+27-2012.00,Producers and Directors,Producers et Directeurs
+27-2012.03,Media Programming Directors,Médias Programming Directeurs
+27-2012.04,Talent Directors,Talent Directeurs
+27-2012.05,Media Technical Directors/Managers,Médias Technical Directeurs/Responsables
+27-2021.00,Athletes and Sports Competitors,Athletes et Sports Competitors
+27-2022.00,Coaches and Scouts,Coaches et Scouts
+27-2023.00,"Umpires, Referees, and Other Sports Officials","Umpires, Referees et Autres Sports Officials"
+27-2031.00,Dancers,Dancers
+27-2032.00,Choreographers,Choreographers
+27-2041.00,Music Directors and Composers,Music Directeurs et Composers
+27-2042.00,Musicians and Singers,Musicians et Singers
+27-2091.00,"Disc Jockeys, Except Radio",Disc Jockeys (sauf Radio
+27-2099.00,"Entertainers and Performers, Sports and Related Workers, All Other","Entertainers et Performers, Sports et Related Travailleurs, Autres"
+27-3011.00,Broadcast Announcers and Radio Disc Jockeys,Broadcast Announcers et Radio Disc Jockeys
+27-3023.00,"News Analysts, Reporters, and Journalists","News Analystees, Reporters et Journalists"
+27-3031.00,Public Relations Specialists,Public Relations Spécialistes
+27-3041.00,Editors,Éditeurs
+27-3042.00,Technical Writers,Technical Rédacteurs
+27-3043.00,Writers and Authors,Rédacteurs et auteurs
+27-3043.05,"Poets, Lyricists and Creative Writers","Poets, Lyricists et Creative Rédacteurs"
+27-3091.00,Interpreters and Translators,Interpreters et Translators
+27-3092.00,Court Reporters and Simultaneous Captioners,Court Reporters et Simultaneous Captioners
+27-3099.00,"Media and Communication Workers, All Other","Médias et Communication Travailleurs, Autres"
+27-4011.00,Audio and Video Technicians,Audio et Video Techniciens
+27-4012.00,Broadcast Technicians,Broadcast Techniciens
+27-4014.00,Sound Engineering Technicians,Sound Ingénieuring Techniciens
+27-4015.00,Lighting Technicians,Lighting Techniciens
+27-4021.00,Photographers,Photographes
+27-4031.00,"Camera Operators, Television, Video, and Film","Camera Opérateurs, Television, Video et Film"
+27-4032.00,Film and Video Editors,Film et Video Éditeurs
+27-4099.00,"Media and Communication Equipment Workers, All Other","Médias et Communication Equipment Travailleurs, Autres"
+29-1011.00,Chiropractors,Chiropractors
+29-1021.00,"Dentists, General","Dentists, General"
+29-1022.00,Oral and Maxillofacial Surgeons,Oral et Maxillofacial Surgeons
+29-1023.00,Orthodontists,Orthodontists
+29-1024.00,Prosthodontists,Prosthodontists
+29-1029.00,"Dentists, All Other Specialists","Dentists, Autres Spécialistes"
+29-1031.00,Dietitians and Nutritionists,Dietitians et Nutritionists
+29-1041.00,Optometrists,Optometrists
+29-1051.00,Pharmacists,Pharmacists
+29-1071.00,Physician Assistants,Médecin Assistants
+29-1071.01,Anesthesiologist Assistants,Anesthesiologist Assistants
+29-1081.00,Podiatrists,Podiatrists
+29-1122.00,Occupational Therapists,Occupational Thérapeutes
+29-1122.01,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists","Low Vision Thérapeutes, Orientation et Mobility Spécialistes et Vision Rehabilitation Thérapeutes"
+29-1123.00,Physical Therapists,Physique Thérapeutes
+29-1124.00,Radiation Therapists,Radiation Thérapeutes
+29-1125.00,Recreational Therapists,Recreational Thérapeutes
+29-1126.00,Respiratory Therapists,Respiratory Thérapeutes
+29-1127.00,Speech-Language Pathologists,Speech-Language Pathologists
+29-1128.00,Exercise Physiologists,Exercise Physiologists
+29-1129.00,"Therapists, All Other","Thérapeutes, Autres"
+29-1129.01,Art Therapists,Art Thérapeutes
+29-1129.02,Music Therapists,Music Thérapeutes
+29-1131.00,Veterinarians,Vétérinaires
+29-1141.00,Registered Nurses,Registered Infirmiers
+29-1141.01,Acute Care Nurses,Acute Care Infirmiers
+29-1141.02,Advanced Practice Psychiatric Nurses,Advanced Practice Psychiatric Infirmiers
+29-1141.03,Critical Care Nurses,Critical Care Infirmiers
+29-1141.04,Clinical Nurse Specialists,Clinical Infirmier Spécialistes
+29-1151.00,Nurse Anesthetists,Infirmier Anesthetists
+29-1161.00,Nurse Midwives,Infirmier Midwives
+29-1171.00,Nurse Practitioners,Infirmier Practitioners
+29-1181.00,Audiologists,Audiologists
+29-1211.00,Anesthesiologists,Anesthesiologists
+29-1212.00,Cardiologists,Cardiologists
+29-1213.00,Dermatologists,Dermatologists
+29-1214.00,Emergency Medicine Physicians,Urgence Medicine Médecins
+29-1215.00,Family Medicine Physicians,Family Medicine Médecins
+29-1216.00,General Internal Medicine Physicians,General Internal Medicine Médecins
+29-1217.00,Neurologists,Neurologists
+29-1218.00,Obstetricians and Gynecologists,Obstetricians et Gynecologists
+29-1221.00,"Pediatricians, General","Pediatricians, General"
+29-1222.00,"Physicians, Pathologists","Médecins, Pathologists"
+29-1223.00,Psychiatrists,Psychiatrists
+29-1224.00,Radiologists,Radiologists
+29-1229.00,"Physicians, All Other","Médecins, Autres"
+29-1229.01,Allergists and Immunologists,Allergists et Immunologists
+29-1229.02,Hospitalists,Hospitalists
+29-1229.03,Urologists,Urologists
+29-1229.04,Physical Medicine and Rehabilitation Physicians,Physique Medicine et Rehabilitation Médecins
+29-1229.05,Preventive Medicine Physicians,Preventive Medicine Médecins
+29-1229.06,Sports Medicine Physicians,Sports Medicine Médecins
+29-1241.00,"Ophthalmologists, Except Pediatric",Ophthalmologists (sauf Pediatric
+29-1242.00,"Orthopedic Surgeons, Except Pediatric",Orthopedic Surgeons (sauf Pediatric
+29-1243.00,Pediatric Surgeons,Pediatric Surgeons
+29-1249.00,"Surgeons, All Other","Surgeons, Autres"
+29-1291.00,Acupuncturists,Acupuncturists
+29-1292.00,Dental Hygienists,Dental Hygienists
+29-1299.00,"Healthcare Diagnosing or Treating Practitioners, All Other","Santécare Diagnosing or Treating Practitioners, Autres"
+29-1299.01,Naturopathic Physicians,Naturopathic Médecins
+29-1299.02,Orthoptists,Orthoptists
+29-2011.00,Medical and Clinical Laboratory Technologists,Médical et Clinical Laboratory Technologues
+29-2011.01,Cytogenetic Technologists,Cytogenetic Technologues
+29-2011.02,Cytotechnologists,Cytotechnologists
+29-2011.04,Histotechnologists,Histotechnologists
+29-2012.00,Medical and Clinical Laboratory Technicians,Médical et Clinical Laboratory Techniciens
+29-2012.01,Histology Technicians,Histology Techniciens
+29-2031.00,Cardiovascular Technologists and Technicians,Cardiovascular Technologues et Techniciens
+29-2032.00,Diagnostic Medical Sonographers,Diagnostic Médical Sonographers
+29-2033.00,Nuclear Medicine Technologists,Nuclear Medicine Technologues
+29-2034.00,Radiologic Technologists and Technicians,Radiologic Technologues et Techniciens
+29-2035.00,Magnetic Resonance Imaging Technologists,Magnetic Resonance Imaging Technologues
+29-2036.00,Medical Dosimetrists,Médical Dosimetrists
+29-2042.00,Emergency Medical Technicians,Urgence Médical Techniciens
+29-2043.00,Paramedics,Paramedics
+29-2051.00,Dietetic Technicians,Dietetic Techniciens
+29-2052.00,Pharmacy Technicians,Pharmacy Techniciens
+29-2053.00,Psychiatric Technicians,Psychiatric Techniciens
+29-2055.00,Surgical Technologists,Surgical Technologues
+29-2056.00,Veterinary Technologists and Technicians,Veterinary Technologues et Techniciens
+29-2057.00,Ophthalmic Medical Technicians,Ophthalmic Médical Techniciens
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,Licensed Practical et Licensed Vocational Infirmiers
+29-2072.00,Medical Records Specialists,Médical Records Spécialistes
+29-2081.00,"Opticians, Dispensing","Opticians, Dispensing"
+29-2091.00,Orthotists and Prosthetists,Orthotists et Prosthetists
+29-2092.00,Hearing Aid Specialists,Hearing Aid Spécialistes
+29-2099.00,"Health Technologists and Technicians, All Other","Santé Technologues et Techniciens, Autres"
+29-2099.01,Neurodiagnostic Technologists,Neurodiagnostic Technologues
+29-2099.05,Ophthalmic Medical Technologists,Ophthalmic Médical Technologues
+29-2099.08,Patient Representatives,Patient Représentants
+29-9021.00,Health Information Technologists and Medical Registrars,Santé Information Technologues et Médical Registrars
+29-9091.00,Athletic Trainers,Athletic Trainers
+29-9092.00,Genetic Counselors,Genetic Counselors
+29-9093.00,Surgical Assistants,Surgical Assistants
+29-9099.00,"Healthcare Practitioners and Technical Workers, All Other","Santécare Practitioners et Technical Travailleurs, Autres"
+29-9099.01,Midwives,Midwives
+31-1121.00,Home Health Aides,Home Santé Aides
+31-1122.00,Personal Care Aides,Personnel Care Aides
+31-1131.00,Nursing Assistants,Nursing Assistants
+31-1132.00,Orderlies,Orderlies
+31-1133.00,Psychiatric Aides,Psychiatric Aides
+31-2011.00,Occupational Therapy Assistants,Occupational Therapy Assistants
+31-2012.00,Occupational Therapy Aides,Occupational Therapy Aides
+31-2021.00,Physical Therapist Assistants,Physique Thérapeute Assistants
+31-2022.00,Physical Therapist Aides,Physique Thérapeute Aides
+31-9011.00,Massage Therapists,Massage Thérapeutes
+31-9091.00,Dental Assistants,Dental Assistants
+31-9092.00,Medical Assistants,Médical Assistants
+31-9093.00,Medical Equipment Preparers,Médical Equipment Preparers
+31-9094.00,Medical Transcriptionists,Médical Transcriptionists
+31-9095.00,Pharmacy Aides,Pharmacy Aides
+31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,Veterinary Assistants et Laboratory Animal Caretakers
+31-9097.00,Phlebotomists,Phlebotomists
+31-9099.00,"Healthcare Support Workers, All Other","Santécare Support Travailleurs, Autres"
+31-9099.01,Speech-Language Pathology Assistants,Speech-Language Pathology Assistants
+31-9099.02,Endoscopy Technicians,Endoscopy Techniciens
+33-1011.00,First-Line Supervisors of Correctional Officers,First-Line Supervisors de Correctional Bureaurs
+33-1012.00,First-Line Supervisors of Police and Detectives,First-Line Supervisors de Police et Detectives
+33-1021.00,First-Line Supervisors of Firefighting and Prevention Workers,First-Line Supervisors de Firefighting et Prevention Travailleurs
+33-1091.00,First-Line Supervisors of Security Workers,First-Line Supervisors de Sécurité Travailleurs
+33-1099.00,"First-Line Supervisors of Protective Service Workers, All Other","First-Line Supervisors de Protective Service Travailleurs, Autres"
+33-2011.00,Firefighters,Pompiers
+33-2021.00,Fire Inspectors and Investigators,Fire Inspecteurs et Investigators
+33-2022.00,Forest Fire Inspectors and Prevention Specialists,Forest Fire Inspecteurs et Prevention Spécialistes
+33-3011.00,Bailiffs,Bailiffs
+33-3012.00,Correctional Officers and Jailers,Correctional Bureaurs et Jailers
+33-3021.00,Detectives and Criminal Investigators,Detectives et Criminal Investigators
+33-3021.02,Police Identification and Records Officers,Police Identification et Records Bureaurs
+33-3021.06,Intelligence Analysts,Intelligence Analystees
+33-3031.00,Fish and Game Wardens,Fish et Game Wardens
+33-3041.00,Parking Enforcement Workers,Parking Enforcement Travailleurs
+33-3051.00,Police and Sheriff's Patrol Officers,Police et Sheriff's Patrol Bureaurs
+33-3051.04,Customs and Border Protection Officers,Customs et Border Protection Bureaurs
+33-3052.00,Transit and Railroad Police,Transit et Railroad Police
+33-9011.00,Animal Control Workers,Animal Contrôle Travailleurs
+33-9021.00,Private Detectives and Investigators,Private Detectives et Investigators
+33-9031.00,Gambling Surveillance Officers and Gambling Investigators,Gambling Surveillance Bureaurs et Gambling Investigators
+33-9032.00,Security Guards,Sécurité Guards
+33-9091.00,Crossing Guards and Flaggers,Crossing Guards et Flaggers
+33-9092.00,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers","Lifeguards, Ski Patrol et Autres Recreational Protective Service Travailleurs"
+33-9093.00,Transportation Security Screeners,Transport Sécurité Screeners
+33-9094.00,School Bus Monitors,Scolaire Bus Monitors
+33-9099.00,"Protective Service Workers, All Other","Protective Service Travailleurs, Autres"
+33-9099.02,Retail Loss Prevention Specialists,Détail Loss Prevention Spécialistes
+35-1011.00,Chefs and Head Cooks,Chefs et Head Cooks
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,First-Line Supervisors de Alimentaire Preparation et Serving Travailleurs
+35-2011.00,"Cooks, Fast Food","Cooks, Fast Alimentaire"
+35-2012.00,"Cooks, Institution and Cafeteria","Cooks, Institution et Cafeteria"
+35-2013.00,"Cooks, Private Household","Cooks, Private Household"
+35-2014.00,"Cooks, Restaurant","Cooks, Restaurant"
+35-2015.00,"Cooks, Short Order","Cooks, Short Order"
+35-2019.00,"Cooks, All Other","Cooks, Autres"
+35-2021.00,Food Preparation Workers,Alimentaire Preparation Travailleurs
+35-3011.00,Bartenders,Bartenders
+35-3023.00,Fast Food and Counter Workers,Fast Alimentaire et Counter Travailleurs
+35-3023.01,Baristas,Baristas
+35-3031.00,Waiters and Waitresses,Waiters et Waitresses
+35-3041.00,"Food Servers, Nonrestaurant","Alimentaire Servers, Nonrestaurant"
+35-9011.00,Dining Room and Cafeteria Attendants and Bartender Helpers,Dining Room et Cafeteria Attendants et Bartender Helpers
+35-9021.00,Dishwashers,Dishwashers
+35-9031.00,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop","Hosts et Hostesses, Restaurant, Lounge et Coffee Shop"
+35-9099.00,"Food Preparation and Serving Related Workers, All Other","Alimentaire Preparation et Serving Related Travailleurs, Autres"
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,First-Line Supervisors de Housekeeping et Janitorial Travailleurs
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers","First-Line Supervisors de Letscaping, Lawn Service et Groundskeeping Travailleurs"
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Janitors et Cleaners (sauf Maids et Housekeeping Cleaners
+37-2012.00,Maids and Housekeeping Cleaners,Maids et Housekeeping Cleaners
+37-2019.00,"Building Cleaning Workers, All Other","Building Cleaning Travailleurs, Autres"
+37-2021.00,Pest Control Workers,Pest Contrôle Travailleurs
+37-3011.00,Landscaping and Groundskeeping Workers,Letscaping et Groundskeeping Travailleurs
+37-3012.00,"Pesticide Handlers, Sprayers, and Applicators, Vegetation","Pesticide Hetlers, Sprayers et Applicators, Vegetation"
+37-3013.00,Tree Trimmers and Pruners,Tree Trimmers et Pruners
+37-3019.00,"Grounds Maintenance Workers, All Other","Grounds Maintenance Travailleurs, Autres"
+39-1013.00,First-Line Supervisors of Gambling Services Workers,First-Line Supervisors de Gambling Services Travailleurs
+39-1014.00,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",First-Line Supervisors de Entertainment et Recreation Travailleurs (sauf Gambling Services
+39-1022.00,First-Line Supervisors of Personal Service Workers,First-Line Supervisors de Personnel Service Travailleurs
+39-2011.00,Animal Trainers,Animal Trainers
+39-2021.00,Animal Caretakers,Animal Caretakers
+39-3011.00,Gambling Dealers,Gambling Dealers
+39-3012.00,Gambling and Sports Book Writers and Runners,Gambling et Sports Book Rédacteurs et Runners
+39-3019.00,"Gambling Service Workers, All Other","Gambling Service Travailleurs, Autres"
+39-3021.00,Motion Picture Projectionists,Motion Picture Projectionists
+39-3031.00,"Ushers, Lobby Attendants, and Ticket Takers","Ushers, Lobby Attendants et Ticket Takers"
+39-3091.00,Amusement and Recreation Attendants,Amusement et Recreation Attendants
+39-3092.00,Costume Attendants,Costume Attendants
+39-3093.00,"Locker Room, Coatroom, and Dressing Room Attendants","Locker Room, Coatroom et Dressing Room Attendants"
+39-3099.00,"Entertainment Attendants and Related Workers, All Other","Entertainment Attendants et Related Travailleurs, Autres"
+39-4011.00,Embalmers,Embalmers
+39-4012.00,Crematory Operators,Crematory Opérateurs
+39-4021.00,Funeral Attendants,Funeral Attendants
+39-4031.00,"Morticians, Undertakers, and Funeral Arrangers","Morticians, Undertakers et Funeral Arrangers"
+39-5011.00,Barbers,Barbers
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists","Hairdressers, Hairstylists et Cosmetologists"
+39-5091.00,"Makeup Artists, Theatrical and Performance","Makeup Artistes, Theatrical et Performance"
+39-5092.00,Manicurists and Pedicurists,Manicurists et Pedicurists
+39-5093.00,Shampooers,Shampooers
+39-5094.00,Skincare Specialists,Skincare Spécialistes
+39-6011.00,Baggage Porters and Bellhops,Baggage Porters et Bellhops
+39-6012.00,Concierges,Concierges
+39-7011.00,Tour Guides and Escorts,Tour Guides et Escorts
+39-7012.00,Travel Guides,Travel Guides
+39-9011.00,Childcare Workers,Garde d'enfants Travailleurs
+39-9011.01,Nannies,Nannies
+39-9031.00,Exercise Trainers and Group Fitness Instructors,Exercise Trainers et Group Fitness Formateurs
+39-9032.00,Recreation Workers,Recreation Travailleurs
+39-9041.00,Residential Advisors,Residential Advisors
+39-9099.00,"Personal Care and Service Workers, All Other","Personnel Care et Service Travailleurs, Autres"
+41-1011.00,First-Line Supervisors of Retail Sales Workers,First-Line Supervisors de Détail Ventes Travailleurs
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,First-Line Supervisors de Non-Détail Ventes Travailleurs
+41-2011.00,Cashiers,Cashiers
+41-2012.00,Gambling Change Persons and Booth Cashiers,Gambling Change Persons et Booth Cashiers
+41-2021.00,Counter and Rental Clerks,Counter et Rental Employés administratifs
+41-2022.00,Parts Salespersons,Parts Ventespersons
+41-2031.00,Retail Salespersons,Détail Ventespersons
+41-3011.00,Advertising Sales Agents,Publicité Ventes Agents
+41-3021.00,Insurance Sales Agents,Assurance Ventes Agents
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents","Securities, Commodities et Financier Services Ventes Agents"
+41-3041.00,Travel Agents,Travel Agents
+41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel","Représentants commerciaux de Services (sauf Publicité, Assurance, Financier Services et Travel"
+41-4011.00,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products","Représentants commerciaux, Gros et Manufacturing, Technical et Scientific Products"
+41-4011.07,Solar Sales Representatives and Assessors,Solaire Représentants commerciaux et Assessors
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products","Représentants commerciaux, Gros et Manufacturing (sauf Technical et Scientific Products"
+41-9011.00,Demonstrators and Product Promoters,Demonstrators et Product Promoters
+41-9012.00,Models,Models
+41-9021.00,Real Estate Brokers,Immobilier Brokers
+41-9022.00,Real Estate Sales Agents,Immobilier Ventes Agents
+41-9031.00,Sales Engineers,Ventes Ingénieurs
+41-9041.00,Telemarketers,Telemarketers
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","Door-to-Door Ventes Travailleurs, News et Street Vendors et Related Travailleurs"
+41-9099.00,"Sales and Related Workers, All Other","Ventes et Related Travailleurs, Autres"
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,First-Line Supervisors de Bureau et Administratif Support Travailleurs
+43-2011.00,"Switchboard Operators, Including Answering Service","Switchboard Opérateurs, Including Answering Service"
+43-2021.00,Telephone Operators,Telephone Opérateurs
+43-2099.00,"Communications Equipment Operators, All Other","Communication Equipment Opérateurs, Autres"
+43-3011.00,Bill and Account Collectors,Bill et Account Collectors
+43-3021.00,Billing and Posting Clerks,Employés de facturation et de comptabilisation
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks","Bookkeeping, Accounting et Auditing Employés administratifs"
+43-3041.00,Gambling Cage Workers,Gambling Cage Travailleurs
+43-3051.00,Payroll and Timekeeping Clerks,Payroll et Timekeeping Employés administratifs
+43-3061.00,Procurement Clerks,Procurement Employés administratifs
+43-3071.00,Tellers,Tellers
+43-3099.00,"Financial Clerks, All Other","Financier Employés administratifs, Autres"
+43-4011.00,Brokerage Clerks,Employés des opérations de courtage
+43-4021.00,Correspondence Clerks,Correspondence Employés administratifs
+43-4031.00,"Court, Municipal, and License Clerks","Court, Municipal et License Employés administratifs"
+43-4041.00,"Credit Authorizers, Checkers, and Clerks","Agents d'autorisation de crédit, vérificateurs et employés administratifs"
+43-4051.00,Customer Service Representatives,Service clientèle Représentants
+43-4061.00,"Eligibility Interviewers, Government Programs","Eligibility Interviewers, Government Programs"
+43-4071.00,File Clerks,File Employés administratifs
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks","Hôtel, Motel et Resort Desk Employés administratifs"
+43-4111.00,"Interviewers, Except Eligibility and Loan",Interviewers (sauf Eligibility et Prêt
+43-4121.00,"Library Assistants, Clerical","Bibliothèque Assistants, Clerical"
+43-4131.00,Loan Interviewers and Clerks,Agents d'entretien et employés chargés des dossiers de prêts
+43-4141.00,New Accounts Clerks,Employés chargés de l'ouverture de nouveaux comptes
+43-4151.00,Order Clerks,Employés chargés du traitement des commandes
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",Ressources humaines Assistants (sauf Payroll et Timekeeping
+43-4171.00,Receptionists and Information Clerks,Receptionists et Information Employés administratifs
+43-4181.00,Reservation and Transportation Ticket Agents and Travel Clerks,Reservation et Transport Ticket Agents et Travel Employés administratifs
+43-4199.00,"Information and Record Clerks, All Other","Information et Record Employés administratifs, Autres"
+43-5011.00,Cargo and Freight Agents,Cargo et Freight Agents
+43-5011.01,Freight Forwarders,Freight Forwarders
+43-5021.00,Couriers and Messengers,Couriers et Messengers
+43-5031.00,Public Safety Telecommunicators,Public Sécurité Telecommunicators
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance","Dispatchers (sauf Police, Fire et Ambulance"
+43-5041.00,"Meter Readers, Utilities","Meter Readers, Utilities"
+43-5051.00,Postal Service Clerks,Postal Service Employés administratifs
+43-5052.00,Postal Service Mail Carriers,Postal Service Mail Carriers
+43-5053.00,"Postal Service Mail Sorters, Processors, and Processing Machine Operators","Postal Service Mail Sorters, Processors et Processing Machine Opérateurs"
+43-5061.00,"Production, Planning, and Expediting Clerks","Production, Planning et Expediting Employés administratifs"
+43-5071.00,"Shipping, Receiving, and Inventory Clerks","Shipping, Receiving et Inventory Employés administratifs"
+43-5111.00,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping","Weighers, Measurers, Checkers et Samplers, Recordkeeping"
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Executive Secretaries et Executive Administratif Assistants
+43-6012.00,Legal Secretaries and Administrative Assistants,Juridique Secretaries et Administratif Assistants
+43-6013.00,Medical Secretaries and Administrative Assistants,Médical Secretaries et Administratif Assistants
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","Secretaries et Administratif Assistants (sauf Juridique, Médical et Executive"
+43-9021.00,Data Entry Keyers,Agents de saisie de données
+43-9022.00,Word Processors and Typists,Opérateurs de traitement de texte et dactylographes
+43-9031.00,Desktop Publishers,Desktop Publishers
+43-9041.00,Insurance Claims and Policy Processing Clerks,Agents de traitement des sinistres et des contrats d'assurance
+43-9051.00,"Mail Clerks and Mail Machine Operators, Except Postal Service",Mail Employés administratifs et Mail Machine Opérateurs (sauf Postal Service
+43-9061.00,"Office Clerks, General","Bureau Employés administratifs, General"
+43-9071.00,"Office Machine Operators, Except Computer",Bureau Machine Opérateurs (sauf Informatique
+43-9081.00,Proofreaders and Copy Markers,Proofreaders et Copy Markers
+43-9111.00,Statistical Assistants,Statistical Assistants
+43-9199.00,"Office and Administrative Support Workers, All Other","Bureau et Administratif Support Travailleurs, Autres"
+45-1011.00,"First-Line Supervisors of Farming, Fishing, and Forestry Workers","First-Line Supervisors de Farming, Fishing et Forestry Travailleurs"
+45-2011.00,Agricultural Inspectors,Agricole Inspecteurs
+45-2021.00,Animal Breeders,Animal Breeders
+45-2041.00,"Graders and Sorters, Agricultural Products","Graders et Sorters, Agricole Products"
+45-2091.00,Agricultural Equipment Operators,Agricole Equipment Opérateurs
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse","Farmworkers et Laborers, Crop, Infirmierry et Greenhouse"
+45-2093.00,"Farmworkers, Farm, Ranch, and Aquacultural Animals","Farmworkers, Farm, Ranch et Aquacultural Animals"
+45-2099.00,"Agricultural Workers, All Other","Agricole Travailleurs, Autres"
+45-3031.00,Fishing and Hunting Workers,Fishing et Hunting Travailleurs
+45-4011.00,Forest and Conservation Workers,Forest et Conservation Travailleurs
+45-4021.00,Fallers,Fallers
+45-4022.00,Logging Equipment Operators,Logging Equipment Opérateurs
+45-4023.00,Log Graders and Scalers,Log Graders et Scalers
+45-4029.00,"Logging Workers, All Other","Logging Travailleurs, Autres"
+47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,First-Line Supervisors de Construction Trades et Extraction Travailleurs
+47-1011.03,Solar Energy Installation Managers,Solaire Énergie Installation Responsables
+47-2011.00,Boilermakers,Boilermakers
+47-2021.00,Brickmasons and Blockmasons,Brickmasons et Blockmasons
+47-2022.00,Stonemasons,Stonemasons
+47-2031.00,Carpenters,Carpenters
+47-2041.00,Carpet Installers,Carpet Installateurs
+47-2042.00,"Floor Layers, Except Carpet, Wood, and Hard Tiles","Floor Layers (sauf Carpet, Wood et Hard Tiles"
+47-2043.00,Floor Sanders and Finishers,Floor Seters et Finishers
+47-2044.00,Tile and Stone Setters,Tile et Stone Setters
+47-2051.00,Cement Masons and Concrete Finishers,Cement Masons et Concrete Finishers
+47-2053.00,Terrazzo Workers and Finishers,Terrazzo Travailleurs et Finishers
+47-2061.00,Construction Laborers,Construction Laborers
+47-2071.00,"Paving, Surfacing, and Tamping Equipment Operators","Paving, Surfacing et Tamping Equipment Opérateurs"
+47-2072.00,Pile Driver Operators,Pile Conducteur Opérateurs
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,Operating Ingénieurs et Autres Construction Equipment Opérateurs
+47-2081.00,Drywall and Ceiling Tile Installers,Drywall et Ceiling Tile Installateurs
+47-2082.00,Tapers,Tapers
+47-2111.00,Electricians,Électriciens
+47-2121.00,Glaziers,Glaziers
+47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall","Insulation Travailleurs, Floor, Ceiling et Wall"
+47-2132.00,"Insulation Workers, Mechanical","Insulation Travailleurs, Mécanicienal"
+47-2141.00,"Painters, Construction and Maintenance","Painters, Construction et Maintenance"
+47-2142.00,Paperhangers,Paperhangers
+47-2151.00,Pipelayers,Pipelayers
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters","Plumbers, Pipefitters et Steamfitters"
+47-2152.04,Solar Thermal Installers and Technicians,Solaire Thermal Installateurs et Techniciens
+47-2161.00,Plasterers and Stucco Masons,Plasterers et Stucco Masons
+47-2171.00,Reinforcing Iron and Rebar Workers,Reinforcing Iron et Rebar Travailleurs
+47-2181.00,Roofers,Roofers
+47-2211.00,Sheet Metal Workers,Sheet Metal Travailleurs
+47-2221.00,Structural Iron and Steel Workers,Structural Iron et Steel Travailleurs
+47-2231.00,Solar Photovoltaic Installers,Solaire Photovoltaic Installateurs
+47-3011.00,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters","Helpers--Brickmasons, Blockmasons, Stonemasons et Tile et Marble Setters"
+47-3012.00,Helpers--Carpenters,Helpers--Carpenters
+47-3013.00,Helpers--Electricians,Helpers--Électriciens
+47-3014.00,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons","Helpers--Painters, Paperhangers, Plasterers et Stucco Masons"
+47-3015.00,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters","Helpers--Pipelayers, Plumbers, Pipefitters et Steamfitters"
+47-3016.00,Helpers--Roofers,Helpers--Roofers
+47-3019.00,"Helpers, Construction Trades, All Other","Helpers, Construction Trades, Autres"
+47-4011.00,Construction and Building Inspectors,Construction et Building Inspecteurs
+47-4011.01,Energy Auditors,Énergie Auditeurs
+47-4021.00,Elevator and Escalator Installers and Repairers,Elevator et Escalator Installateurs et Réparateurs
+47-4031.00,Fence Erectors,Fence Erectors
+47-4041.00,Hazardous Materials Removal Workers,Hazardous Materials Removal Travailleurs
+47-4051.00,Highway Maintenance Workers,Highway Maintenance Travailleurs
+47-4061.00,Rail-Track Laying and Maintenance Equipment Operators,Rail-Track Laying et Maintenance Equipment Opérateurs
+47-4071.00,Septic Tank Servicers and Sewer Pipe Cleaners,Septic Tank Servicers et Sewer Pipe Cleaners
+47-4091.00,Segmental Pavers,Segmental Pavers
+47-4099.00,"Construction and Related Workers, All Other","Construction et Related Travailleurs, Autres"
+47-4099.03,Weatherization Installers and Technicians,Weatherization Installateurs et Techniciens
+47-5011.00,"Derrick Operators, Oil and Gas","Derrick Opérateurs, Oil et Gas"
+47-5012.00,"Rotary Drill Operators, Oil and Gas","Rotary Drill Opérateurs, Oil et Gas"
+47-5013.00,"Service Unit Operators, Oil and Gas","Service Unit Opérateurs, Oil et Gas"
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining","Excavating et Loading Machine et Dragline Opérateurs, Surface Mines"
+47-5023.00,"Earth Drillers, Except Oil and Gas",Earth Drillers (sauf Oil et Gas
+47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters","Explosives Travailleurs, Ordnance Hetling Experts et Blasters"
+47-5041.00,Continuous Mining Machine Operators,Continuous Mines Machine Opérateurs
+47-5043.00,"Roof Bolters, Mining","Roof Bolters, Mines"
+47-5044.00,"Loading and Moving Machine Operators, Underground Mining","Loading et Moving Machine Opérateurs, Underground Mines"
+47-5049.00,"Underground Mining Machine Operators, All Other","Underground Mines Machine Opérateurs, Autres"
+47-5051.00,"Rock Splitters, Quarry","Rock Splitters, Quarry"
+47-5071.00,"Roustabouts, Oil and Gas","Roustabouts, Oil et Gas"
+47-5081.00,Helpers--Extraction Workers,Helpers--Extraction Travailleurs
+47-5099.00,"Extraction Workers, All Other","Extraction Travailleurs, Autres"
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers","First-Line Supervisors de Mécaniciens, Installateurs et Réparateurs"
+49-2011.00,"Computer, Automated Teller, and Office Machine Repairers","Informatique, Automated Teller et Bureau Machine Réparateurs"
+49-2021.00,"Radio, Cellular, and Tower Equipment Installers and Repairers","Radio, Cellular et Tower Equipment Installateurs et Réparateurs"
+49-2022.00,"Telecommunications Equipment Installers and Repairers, Except Line Installers",Telecommunications Equipment Installateurs et Réparateurs (sauf Line Installateurs
+49-2091.00,Avionics Technicians,Avionics Techniciens
+49-2092.00,"Electric Motor, Power Tool, and Related Repairers","Electric Motor, Énergie Tool et Related Réparateurs"
+49-2093.00,"Electrical and Electronics Installers and Repairers, Transportation Equipment","Électrique et Électronique Installateurs et Réparateurs, Transport Equipment"
+49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment","Électrique et Électronique Réparateurs, Commercial et Industriel Equipment"
+49-2095.00,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay","Électrique et Électronique Réparateurs, Énergiehouse, Substation et Relay"
+49-2096.00,"Electronic Equipment Installers and Repairers, Motor Vehicles","Electronic Equipment Installateurs et Réparateurs, Motor Vehicles"
+49-2097.00,Audiovisual Equipment Installers and Repairers,Audiovisual Equipment Installateurs et Réparateurs
+49-2098.00,Security and Fire Alarm Systems Installers,Sécurité et Fire Alarm Systèmes Installateurs
+49-3011.00,Aircraft Mechanics and Service Technicians,Aircraft Mécaniciens et Service Techniciens
+49-3021.00,Automotive Body and Related Repairers,Automotive Body et Related Réparateurs
+49-3022.00,Automotive Glass Installers and Repairers,Automotive Glass Installateurs et Réparateurs
+49-3023.00,Automotive Service Technicians and Mechanics,Automotive Service Techniciens et Mécaniciens
+49-3031.00,Bus and Truck Mechanics and Diesel Engine Specialists,Bus et Truck Mécaniciens et Diesel Engine Spécialistes
+49-3041.00,Farm Equipment Mechanics and Service Technicians,Farm Equipment Mécaniciens et Service Techniciens
+49-3042.00,"Mobile Heavy Equipment Mechanics, Except Engines",Mobile Heavy Equipment Mécaniciens (sauf Engines
+49-3043.00,Rail Car Repairers,Rail Car Réparateurs
+49-3051.00,Motorboat Mechanics and Service Technicians,Motorboat Mécaniciens et Service Techniciens
+49-3052.00,Motorcycle Mechanics,Motorcycle Mécaniciens
+49-3053.00,Outdoor Power Equipment and Other Small Engine Mechanics,Outdoor Énergie Equipment et Autres Small Engine Mécaniciens
+49-3091.00,Bicycle Repairers,Bicycle Réparateurs
+49-3092.00,Recreational Vehicle Service Technicians,Recreational Vehicle Service Techniciens
+49-3093.00,Tire Repairers and Changers,Tire Réparateurs et Changers
+49-9011.00,Mechanical Door Repairers,Mécanicienal Door Réparateurs
+49-9012.00,"Control and Valve Installers and Repairers, Except Mechanical Door",Contrôle et Valve Installateurs et Réparateurs (sauf Mécanicienal Door
+49-9021.00,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","Heating, Air Conditioning et Refrigeration Mécaniciens et Installateurs"
+49-9031.00,Home Appliance Repairers,Home Appliance Réparateurs
+49-9041.00,Industrial Machinery Mechanics,Industriel Machinery Mécaniciens
+49-9043.00,"Maintenance Workers, Machinery","Maintenance Travailleurs, Machinery"
+49-9044.00,Millwrights,Millwrights
+49-9045.00,"Refractory Materials Repairers, Except Brickmasons",Refractory Materials Réparateurs (sauf Brickmasons
+49-9051.00,Electrical Power-Line Installers and Repairers,Électrique Énergie-Line Installateurs et Réparateurs
+49-9052.00,Telecommunications Line Installers and Repairers,Telecommunications Line Installateurs et Réparateurs
+49-9061.00,Camera and Photographic Equipment Repairers,Camera et Photographic Equipment Réparateurs
+49-9062.00,Medical Equipment Repairers,Médical Equipment Réparateurs
+49-9063.00,Musical Instrument Repairers and Tuners,Musical Instrument Réparateurs et Tuners
+49-9064.00,Watch and Clock Repairers,Watch et Clock Réparateurs
+49-9069.00,"Precision Instrument and Equipment Repairers, All Other","Precision Instrument et Equipment Réparateurs, Autres"
+49-9071.00,"Maintenance and Repair Workers, General","Maintenance et Repair Travailleurs, General"
+49-9081.00,Wind Turbine Service Technicians,Éolien Turbine Service Techniciens
+49-9091.00,"Coin, Vending, and Amusement Machine Servicers and Repairers","Coin, Vending et Amusement Machine Servicers et Réparateurs"
+49-9092.00,Commercial Divers,Commercial Divers
+49-9094.00,Locksmiths and Safe Repairers,Locksmiths et Safe Réparateurs
+49-9095.00,Manufactured Building and Mobile Home Installers,Manufactured Building et Mobile Home Installateurs
+49-9096.00,Riggers,Riggers
+49-9097.00,Signal and Track Switch Repairers,Signal et Track Switch Réparateurs
+49-9098.00,"Helpers--Installation, Maintenance, and Repair Workers","Helpers--Installation, Maintenance et Repair Travailleurs"
+49-9099.00,"Installation, Maintenance, and Repair Workers, All Other","Installation, Maintenance et Repair Travailleurs, Autres"
+49-9099.01,Geothermal Technicians,Géothermie Techniciens
+51-1011.00,First-Line Supervisors of Production and Operating Workers,First-Line Supervisors de Production et Operating Travailleurs
+51-2011.00,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers","Aircraft Structure, Surfaces, Rigging et Systèmes Assemblers"
+51-2021.00,"Coil Winders, Tapers, and Finishers","Coil Éolieners, Tapers et Finishers"
+51-2022.00,Electrical and Electronic Equipment Assemblers,Électrique et Electronic Equipment Assemblers
+51-2023.00,Electromechanical Equipment Assemblers,Electromechanical Equipment Assemblers
+51-2031.00,Engine and Other Machine Assemblers,Engine et Autres Machine Assemblers
+51-2041.00,Structural Metal Fabricators and Fitters,Structural Metal Fabricators et Fitters
+51-2051.00,Fiberglass Laminators and Fabricators,Fiberglass Laminators et Fabricators
+51-2061.00,Timing Device Assemblers and Adjusters,Timing Device Assemblers et Adjusters
+51-2092.00,Team Assemblers,Team Assemblers
+51-2099.00,"Assemblers and Fabricators, All Other","Assemblers et Fabricators, Autres"
+51-3011.00,Bakers,Bakers
+51-3021.00,Butchers and Meat Cutters,Butchers et Meat Cutters
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers","Meat, Poultry et Fish Cutters et Trimmers"
+51-3023.00,Slaughterers and Meat Packers,Slaughterers et Meat Packers
+51-3091.00,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders","Alimentaire et Tobacco Roasting, Baking et Drying Machine Opérateurs et Tenders"
+51-3092.00,Food Batchmakers,Alimentaire Batchmakers
+51-3093.00,Food Cooking Machine Operators and Tenders,Alimentaire Cooking Machine Opérateurs et Tenders
+51-3099.00,"Food Processing Workers, All Other","Alimentaire Processing Travailleurs, Autres"
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic","Extruding et Drawing Machine Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4022.00,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic","Forging Machine Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4023.00,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic","Rolling Machine Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4031.00,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic","Cutting, Punching et Press Machine Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4032.00,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Drilling et Boring Machine Tool Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4033.00,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Grinding, Lapping, Polishing et Buffing Machine Tool Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4034.00,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Lathe et Turning Machine Tool Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4035.00,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic","Milling et Planing Machine Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4041.00,Machinists,Machinists
+51-4051.00,Metal-Refining Furnace Operators and Tenders,Metal-Refining Furnace Opérateurs et Tenders
+51-4052.00,"Pourers and Casters, Metal","Pourers et Casters, Metal"
+51-4061.00,"Model Makers, Metal and Plastic","Model Makers, Metal et Plastic"
+51-4062.00,"Patternmakers, Metal and Plastic","Patternmakers, Metal et Plastic"
+51-4071.00,Foundry Mold and Coremakers,Foundry Mold et Coremakers
+51-4072.00,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic","Molding, Coremaking et Casting Machine Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4081.00,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic","Multiple Machine Tool Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4111.00,Tool and Die Makers,Tool et Die Makers
+51-4121.00,"Welders, Cutters, Solderers, and Brazers","Welders, Cutters, Solderers et Brazers"
+51-4122.00,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders","Welding, Soldering et Brazing Machine Setters, Opérateurs et Tenders"
+51-4191.00,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic","Heat Treating Equipment Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4192.00,"Layout Workers, Metal and Plastic","Layout Travailleurs, Metal et Plastic"
+51-4193.00,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic","Plating Machine Setters, Opérateurs et Tenders, Metal et Plastic"
+51-4194.00,"Tool Grinders, Filers, and Sharpeners","Tool Grinders, Filers et Sharpeners"
+51-4199.00,"Metal Workers and Plastic Workers, All Other","Metal Travailleurs et Plastic Travailleurs, Autres"
+51-5111.00,Prepress Technicians and Workers,Prepress Techniciens et Travailleurs
+51-5112.00,Printing Press Operators,Printing Press Opérateurs
+51-5113.00,Print Binding and Finishing Workers,Print Binding et Finishing Travailleurs
+51-6011.00,Laundry and Dry-Cleaning Workers,Laundry et Dry-Cleaning Travailleurs
+51-6021.00,"Pressers, Textile, Garment, and Related Materials","Pressers, Textile, Garment et Related Materials"
+51-6031.00,Sewing Machine Operators,Sewing Machine Opérateurs
+51-6041.00,Shoe and Leather Workers and Repairers,Shoe et Leather Travailleurs et Réparateurs
+51-6042.00,Shoe Machine Operators and Tenders,Shoe Machine Opérateurs et Tenders
+51-6051.00,"Sewers, Hand","Sewers, Het"
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers","Tailors, Dressmakers et Custom Sewers"
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,Textile Bleaching et Dyeing Machine Opérateurs et Tenders
+51-6062.00,"Textile Cutting Machine Setters, Operators, and Tenders","Textile Cutting Machine Setters, Opérateurs et Tenders"
+51-6063.00,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders","Textile Knitting et Weaving Machine Setters, Opérateurs et Tenders"
+51-6064.00,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders","Textile Éoliening, Twisting et Drawing Out Machine Setters, Opérateurs et Tenders"
+51-6091.00,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers","Extruding et Forming Machine Setters, Opérateurs et Tenders, Synthetic et Glass Fibers"
+51-6092.00,Fabric and Apparel Patternmakers,Fabric et Apparel Patternmakers
+51-6093.00,Upholsterers,Upholsterers
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other","Textile, Apparel et Furnishings Travailleurs, Autres"
+51-7011.00,Cabinetmakers and Bench Carpenters,Cabinetmakers et Bench Carpenters
+51-7021.00,Furniture Finishers,Furniture Finishers
+51-7031.00,"Model Makers, Wood","Model Makers, Wood"
+51-7032.00,"Patternmakers, Wood","Patternmakers, Wood"
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood","Sawing Machine Setters, Opérateurs et Tenders, Wood"
+51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing","Woodworking Machine Setters, Opérateurs et Tenders (sauf Sawing"
+51-7099.00,"Woodworkers, All Other","Woodworkers, Autres"
+51-8011.00,Nuclear Power Reactor Operators,Nuclear Énergie Reactor Opérateurs
+51-8012.00,Power Distributors and Dispatchers,Énergie Distributors et Dispatchers
+51-8013.00,Power Plant Operators,Énergie Plant Opérateurs
+51-8013.03,Biomass Plant Technicians,Biomasse Plant Techniciens
+51-8013.04,Hydroelectric Plant Technicians,Hydroélectrique Plant Techniciens
+51-8021.00,Stationary Engineers and Boiler Operators,Stationary Ingénieurs et Boiler Opérateurs
+51-8031.00,Water and Wastewater Treatment Plant and System Operators,Eau et Déchetswater Treatment Plant et Système Opérateurs
+51-8091.00,Chemical Plant and System Operators,Chemical Plant et Système Opérateurs
+51-8092.00,Gas Plant Operators,Gas Plant Opérateurs
+51-8093.00,"Petroleum Pump System Operators, Refinery Operators, and Gaugers","Pétrole Pump Système Opérateurs, Refinery Opérateurs et Gaugers"
+51-8099.00,"Plant and System Operators, All Other","Plant et Système Opérateurs, Autres"
+51-8099.01,Biofuels Processing Technicians,Biocarburants Processing Techniciens
+51-9011.00,Chemical Equipment Operators and Tenders,Chemical Equipment Opérateurs et Tenders
+51-9012.00,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders","Separating, Filtering, Clarifying, Precipitating et Still Machine Setters, Opérateurs et Tenders"
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders","Crushing, Grinding et Polishing Machine Setters, Opérateurs et Tenders"
+51-9022.00,"Grinding and Polishing Workers, Hand","Grinding et Polishing Travailleurs, Het"
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders","Mixing et Blending Machine Setters, Opérateurs et Tenders"
+51-9031.00,"Cutters and Trimmers, Hand","Cutters et Trimmers, Het"
+51-9032.00,"Cutting and Slicing Machine Setters, Operators, and Tenders","Cutting et Slicing Machine Setters, Opérateurs et Tenders"
+51-9041.00,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders","Extruding, Forming, Pressing et Compacting Machine Setters, Opérateurs et Tenders"
+51-9051.00,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders","Furnace, Kiln, Oven, Drier et Kettle Opérateurs et Tenders"
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers","Inspecteurs, Testers, Sorters, Samplers et Weighers"
+51-9071.00,Jewelers and Precious Stone and Metal Workers,Jewelers et Precious Stone et Metal Travailleurs
+51-9071.06,Gem and Diamond Workers,Gem et Diamond Travailleurs
+51-9081.00,Dental Laboratory Technicians,Dental Laboratory Techniciens
+51-9082.00,Medical Appliance Technicians,Médical Appliance Techniciens
+51-9083.00,Ophthalmic Laboratory Technicians,Ophthalmic Laboratory Techniciens
+51-9111.00,Packaging and Filling Machine Operators and Tenders,Packaging et Filling Machine Opérateurs et Tenders
+51-9123.00,"Painting, Coating, and Decorating Workers","Painting, Coating et Decorating Travailleurs"
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders","Coating, Painting et Spraying Machine Setters, Opérateurs et Tenders"
+51-9141.00,Semiconductor Processing Technicians,Semiconductor Processing Techniciens
+51-9151.00,Photographic Process Workers and Processing Machine Operators,Photographic Process Travailleurs et Processing Machine Opérateurs
+51-9161.00,Computer Numerically Controlled Tool Operators,Informatique Numerically Contrôleled Tool Opérateurs
+51-9162.00,Computer Numerically Controlled Tool Programmers,Informatique Numerically Contrôleled Tool Programmeurs
+51-9191.00,Adhesive Bonding Machine Operators and Tenders,Adhesive Bonding Machine Opérateurs et Tenders
+51-9192.00,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders","Cleaning, Washing et Metal Pickling Equipment Opérateurs et Tenders"
+51-9193.00,Cooling and Freezing Equipment Operators and Tenders,Cooling et Freezing Equipment Opérateurs et Tenders
+51-9194.00,Etchers and Engravers,Etchers et Engravers
+51-9195.00,"Molders, Shapers, and Casters, Except Metal and Plastic","Molders, Shapers et Casters (sauf Metal et Plastic"
+51-9195.03,"Stone Cutters and Carvers, Manufacturing","Stone Cutters et Carvers, Manufacturing"
+51-9195.04,"Glass Blowers, Molders, Benders, and Finishers","Glass Blowers, Molders, Benders et Finishers"
+51-9195.05,"Potters, Manufacturing","Potters, Manufacturing"
+51-9196.00,"Paper Goods Machine Setters, Operators, and Tenders","Paper Goods Machine Setters, Opérateurs et Tenders"
+51-9197.00,Tire Builders,Tire Builders
+51-9198.00,Helpers--Production Workers,Helpers--Production Travailleurs
+51-9199.00,"Production Workers, All Other","Production Travailleurs, Autres"
+53-1041.00,Aircraft Cargo Handling Supervisors,Aircraft Cargo Hetling Supervisors
+53-1042.00,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand","First-Line Supervisors de Helpers, Laborers et Material Movers, Het"
+53-1042.01,Recycling Coordinators,Recyclage Coordinateurs
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,First-Line Supervisors de Material-Moving Machine et Vehicle Opérateurs
+53-1044.00,First-Line Supervisors of Passenger Attendants,First-Line Supervisors de Passenger Attendants
+53-1049.00,"First-Line Supervisors of Transportation Workers, All Other","First-Line Supervisors de Transport Travailleurs, Autres"
+53-2011.00,"Airline Pilots, Copilots, and Flight Engineers","Airline Pilotees, Copilots et Vol Ingénieurs"
+53-2012.00,Commercial Pilots,Commercial Pilotees
+53-2021.00,Air Traffic Controllers,Air Traffic Contrôlelers
+53-2022.00,Airfield Operations Specialists,Airfield Opérations Spécialistes
+53-2031.00,Flight Attendants,Vol Attendants
+53-3011.00,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",Ambulance Conducteurs et Attendants (sauf Urgence Médical Techniciens
+53-3031.00,Driver/Sales Workers,Conducteur/Ventes Travailleurs
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Heavy et Tractor-Trailer Truck Conducteurs
+53-3033.00,Light Truck Drivers,Light Truck Conducteurs
+53-3051.00,"Bus Drivers, School","Bus Conducteurs, Scolaire"
+53-3052.00,"Bus Drivers, Transit and Intercity","Bus Conducteurs, Transit et Intercity"
+53-3053.00,Shuttle Drivers and Chauffeurs,Shuttle Conducteurs et Chauffeurs
+53-3054.00,Taxi Drivers,Taxi Conducteurs
+53-3099.00,"Motor Vehicle Operators, All Other","Motor Vehicle Opérateurs, Autres"
+53-4011.00,Locomotive Engineers,Locomotive Ingénieurs
+53-4013.00,"Rail Yard Engineers, Dinkey Operators, and Hostlers","Rail Yard Ingénieurs, Dinkey Opérateurs et Hostlers"
+53-4022.00,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers","Railroad Brake, Signal et Switch Opérateurs et Locomotive Firers"
+53-4031.00,Railroad Conductors and Yardmasters,Railroad Conductors et Yardmasters
+53-4041.00,Subway and Streetcar Operators,Subway et Streetcar Opérateurs
+53-4099.00,"Rail Transportation Workers, All Other","Rail Transport Travailleurs, Autres"
+53-5011.00,Sailors and Marine Oilers,Sailors et Marine Oilers
+53-5021.00,"Captains, Mates, and Pilots of Water Vessels","Captains, Mates et Pilotees de Eau Vessels"
+53-5022.00,Motorboat Operators,Motorboat Opérateurs
+53-5031.00,Ship Engineers,Ship Ingénieurs
+53-6011.00,Bridge and Lock Tenders,Bridge et Lock Tenders
+53-6021.00,Parking Attendants,Parking Attendants
+53-6031.00,Automotive and Watercraft Service Attendants,Automotive et Eaucraft Service Attendants
+53-6032.00,Aircraft Service Attendants,Aircraft Service Attendants
+53-6041.00,Traffic Technicians,Traffic Techniciens
+53-6051.00,Transportation Inspectors,Transport Inspecteurs
+53-6051.01,Aviation Inspectors,Aviation Inspecteurs
+53-6051.07,"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation","Transport Vehicle, Equipment et Systèmes Inspecteurs (sauf Aviation"
+53-6061.00,Passenger Attendants,Passenger Attendants
+53-6099.00,"Transportation Workers, All Other","Transport Travailleurs, Autres"
+53-7011.00,Conveyor Operators and Tenders,Conveyor Opérateurs et Tenders
+53-7021.00,Crane and Tower Operators,Crane et Tower Opérateurs
+53-7031.00,Dredge Operators,Dredge Opérateurs
+53-7041.00,Hoist and Winch Operators,Hoist et Winch Opérateurs
+53-7051.00,Industrial Truck and Tractor Operators,Industriel Truck et Tractor Opérateurs
+53-7061.00,Cleaners of Vehicles and Equipment,Cleaners de Vehicles et Equipment
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand","Laborers et Freight, Stock et Material Movers, Het"
+53-7062.04,Recycling and Reclamation Workers,Recyclage et Reclamation Travailleurs
+53-7063.00,Machine Feeders and Offbearers,Machine Feeders et Offbearers
+53-7064.00,"Packers and Packagers, Hand","Packers et Packagers, Het"
+53-7065.00,Stockers and Order Fillers,Stockers et Order Fillers
+53-7071.00,Gas Compressor and Gas Pumping Station Operators,Gas Compressor et Gas Pumping Station Opérateurs
+53-7072.00,"Pump Operators, Except Wellhead Pumpers",Pump Opérateurs (sauf Wellhead Pumpers
+53-7073.00,Wellhead Pumpers,Wellhead Pumpers
+53-7081.00,Refuse and Recyclable Material Collectors,Refuse et Recyclable Material Collectors
+53-7121.00,"Tank Car, Truck, and Ship Loaders","Tank Car, Truck et Ship Loaders"
+53-7199.00,"Material Moving Workers, All Other","Material Moving Travailleurs, Autres"
+55-1011.00,Air Crew Officers,Air Crew Bureaurs
+55-1012.00,Aircraft Launch and Recovery Officers,Aircraft Launch et Recovery Bureaurs
+55-1013.00,Armored Assault Vehicle Officers,Armored Assault Vehicle Bureaurs
+55-1014.00,Artillery and Missile Officers,Artillery et Missile Bureaurs
+55-1015.00,Command and Control Center Officers,Commet et Contrôle Center Bureaurs
+55-1016.00,Infantry Officers,Infantry Bureaurs
+55-1017.00,Special Forces Officers,Special Forces Bureaurs
+55-1019.00,"Military Officer Special and Tactical Operations Leaders, All Other","Military Bureaur Special et Tactical Opérations Leaders, Autres"
+55-2011.00,First-Line Supervisors of Air Crew Members,First-Line Supervisors de Air Crew Members
+55-2012.00,First-Line Supervisors of Weapons Specialists/Crew Members,First-Line Supervisors de Weapons Spécialistes/Crew Members
+55-2013.00,First-Line Supervisors of All Other Tactical Operations Specialists,First-Line Supervisors de Autres Tactical Opérations Spécialistes
+55-3011.00,Air Crew Members,Air Crew Members
+55-3012.00,Aircraft Launch and Recovery Specialists,Aircraft Launch et Recovery Spécialistes
+55-3013.00,Armored Assault Vehicle Crew Members,Armored Assault Vehicle Crew Members
+55-3014.00,Artillery and Missile Crew Members,Artillery et Missile Crew Members
+55-3015.00,Command and Control Center Specialists,Commet et Contrôle Center Spécialistes
+55-3016.00,Infantry,Infantry
+55-3018.00,Special Forces,Special Forces
+55-3019.00,"Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other","Military Enlisted Tactical Opérations et Air/Weapons Spécialistes et Crew Members, Autres"

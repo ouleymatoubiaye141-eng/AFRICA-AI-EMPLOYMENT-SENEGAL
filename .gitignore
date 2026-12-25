@@ -21,3 +21,18 @@ Thumbs.db
 
 # Données brutes privées
 data/brut/
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# Python backend
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.venv/
+*.pyc
+
+# Environnements locaux
+.env.local
