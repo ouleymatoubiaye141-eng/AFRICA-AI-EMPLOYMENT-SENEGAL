@@ -5,7 +5,6 @@ import {
   Activity,
   ArrowUpRight,
   BriefcaseBusiness,
-  ChartNoAxesCombined,
   CircleHelp,
   Database,
   GraduationCap,
@@ -16,6 +15,8 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
+
+import AppNavigation from "@/components/app-navigation";
 
 import {
   ResponsiveContainer,
@@ -35,18 +36,23 @@ const API_URL =
 
 type Row = Record<string, string | number | null | undefined>;
 
-
 const PROFESSION_TRANSLATIONS: Record<string, string> = {
   "Data Entry Keyers": "Agents de saisie de données",
   "Word Processors and Typists": "Opérateurs de traitement de texte et dactylographes",
-  "Credit Authorizers, Checkers, and Clerks": "Agents d'autorisation de crédit, vérificateurs et employés administratifs",
-  "Billing and Posting Clerks": "Employés de facturation et de comptabilisation",
+  "Credit Authorizers, Checkers, and Clerks":
+    "Agents d'autorisation de crédit, vérificateurs et employés administratifs",
+  "Billing and Posting Clerks":
+    "Employés de facturation et de comptabilisation",
   "Brokerage Clerks": "Employés des opérations de courtage",
-  "New Accounts Clerks": "Employés chargés de l'ouverture de nouveaux comptes",
-  "Loan Interviewers and Clerks": "Agents d'entretien et employés administratifs chargés des dossiers de prêts",
-  "Insurance Claims and Policy Processing Clerks": "Agents de traitement des sinistres et des contrats d'assurance",
+  "New Accounts Clerks":
+    "Employés chargés de l'ouverture de nouveaux comptes",
+  "Loan Interviewers and Clerks":
+    "Agents d'entretien et employés administratifs chargés des dossiers de prêts",
+  "Insurance Claims and Policy Processing Clerks":
+    "Agents de traitement des sinistres et des contrats d'assurance",
   "Order Clerks": "Employés chargés du traitement des commandes",
-  "Office and Administrative Support Workers, All Other": "Autres employés du soutien administratif et de bureau",
+  "Office and Administrative Support Workers, All Other":
+    "Autres employés du soutien administratif et de bureau",
 };
 
 function translateProfession(title: unknown) {
@@ -122,6 +128,7 @@ export default function Home() {
         );
 
         const failed = responses.find((response) => !response.ok);
+
         if (failed) {
           throw new Error(`Erreur API : ${failed.status}`);
         }
@@ -143,7 +150,9 @@ export default function Home() {
         setTotal(professionData.total ?? 0);
       } catch (err) {
         setError(
-          err instanceof Error ? err.message : "Erreur de connexion au serveur.",
+          err instanceof Error
+            ? err.message
+            : "Erreur de connexion au serveur.",
         );
       } finally {
         setLoading(false);
@@ -155,9 +164,17 @@ export default function Home() {
 
   const navigation = [
     { label: "Vue générale", icon: LayoutDashboard, href: "#accueil" },
-    { label: "Marché de l'emploi", icon: BriefcaseBusiness, href: "#emploi" },
+    {
+      label: "Marché de l'emploi",
+      icon: BriefcaseBusiness,
+      href: "#emploi",
+    },
     { label: "Exposition à l'IA", icon: Sparkles, href: "#exposition" },
-    { label: "Explorateur des métiers", icon: Search, href: "/explorateur" },
+    {
+      label: "Explorateur des métiers",
+      icon: Search,
+      href: "/explorateur",
+    },
     { label: "Méthodologie", icon: GraduationCap, href: "#methodologie" },
   ];
 
@@ -217,64 +234,20 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-[#F5F7FB]">
-      <aside className="sidebar fixed inset-y-0 left-0 z-30 flex w-[260px] flex-col border-r border-slate-100 bg-white px-5 py-7">
-        <a href="#accueil" className="mb-10 flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#102A43] text-white">
-            <ChartNoAxesCombined size={23} />
-          </div>
-          <div>
-            <p className="text-[15px] font-extrabold text-[#102A43]">AFRICA AI</p>
-            <p className="text-[11px] font-semibold tracking-[2px] text-[#087F5B]">
-              EMPLOYMENT
-            </p>
-          </div>
-        </a>
+      <AppNavigation />
 
-        <p className="mb-3 px-3 text-[10px] font-bold uppercase tracking-[2px] text-slate-400">
-          Menu principal
-        </p>
-
-        <nav className="flex flex-col gap-2">
-          {navigation.map((item, index) => {
-            const Icon = item.icon;
-            return (
-              <a
-                key={item.label}
-                href={item.href}
-                className={`sidebar-link ${index === 0 ? "active" : ""}`}
-              >
-                <Icon size={18} />
-                {item.label}
-              </a>
-            );
-          })}
-        </nav>
-
-        <div className="mt-auto rounded-2xl bg-[#102A43] p-5 text-white">
-          <div className="mb-3 flex h-9 w-9 items-center justify-center rounded-xl bg-white/10">
-            <ShieldCheck size={19} />
-          </div>
-          <p className="text-sm font-semibold">Données & recherche</p>
-          <p className="mt-2 text-xs leading-5 text-slate-300">
-            Une plateforme d'analyse statistique consacrée à l'avenir de
-            l'emploi au Sénégal.
-          </p>
-          <p className="mt-4 text-[10px] font-medium uppercase tracking-wider text-emerald-300">
-            Sénégal · 2026
-          </p>
-        </div>
-      </aside>
-
-      <main className="main-content ml-[260px] px-9 py-7">
+      <main className="main-content ml-0 px-4 py-5 md:ml-[260px] md:px-9 md:py-7">
         <header className="mb-9 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <button
               onClick={() => setMobileMenu(!mobileMenu)}
               className="rounded-xl border border-slate-200 bg-white p-2 md:hidden"
               aria-label="Ouvrir le menu"
+              aria-expanded={mobileMenu}
             >
               <Menu size={20} />
             </button>
+
             <div>
               <p className="text-xs font-medium text-slate-400">
                 AFRICA AI EMPLOYMENT / SÉNÉGAL
@@ -290,6 +263,7 @@ export default function Home() {
               <Activity size={15} className="text-[#087F5B]" />
               Analyse statistique
             </div>
+
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E7F3ED] text-sm font-bold text-[#087F5B]">
               SN
             </div>
@@ -300,6 +274,7 @@ export default function Home() {
           <div className="mb-6 rounded-2xl border border-slate-100 bg-white p-3 md:hidden">
             {navigation.map((item) => {
               const Icon = item.icon;
+
               return (
                 <a
                   key={item.label}
@@ -327,16 +302,21 @@ export default function Home() {
               <Sparkles size={13} />
               INTELLIGENCE ARTIFICIELLE & MARCHÉ DU TRAVAIL
             </div>
+
             <h2 className="text-3xl font-bold leading-tight tracking-tight md:text-[40px]">
               Comprendre l'avenir
               <br />
-              <span className="text-emerald-300">de l'emploi au Sénégal.</span>
+              <span className="text-emerald-300">
+                de l'emploi au Sénégal.
+              </span>
             </h2>
+
             <p className="mt-4 max-w-xl text-sm leading-7 text-slate-300">
               Explorez les indicateurs du marché du travail et découvrez
               comment l'intelligence artificielle pourrait transformer les
               métiers et les compétences professionnelles.
             </p>
+
             <a
               href="#exposition"
               className="mt-7 inline-flex items-center gap-2 rounded-xl bg-[#087F5B] px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-600"
@@ -349,7 +329,9 @@ export default function Home() {
 
         {error && (
           <div className="mb-6 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">
-            <p className="font-semibold">Connexion aux données impossible</p>
+            <p className="font-semibold">
+              Connexion aux données impossible
+            </p>
             <p className="mt-1">{error}</p>
             <p className="mt-2 text-xs">
               Vérifie que FastAPI fonctionne sur le port 8000.
@@ -369,14 +351,19 @@ export default function Home() {
               Données du deuxième trimestre 2026
             </p>
           </div>
+
           <span className="rounded-lg bg-white px-3 py-2 text-xs font-medium text-slate-500 shadow-sm">
             Source : ANSD
           </span>
         </div>
 
-        <section id="emploi" className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <section
+          id="emploi"
+          className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4"
+        >
           {metrics.map((metric) => {
             const Icon = metric.icon;
+
             return (
               <article
                 key={metric.label}
@@ -384,18 +371,26 @@ export default function Home() {
               >
                 <div className="flex items-start justify-between">
                   <div>
-                    <p className="text-xs font-medium text-slate-500">{metric.label}</p>
+                    <p className="text-xs font-medium text-slate-500">
+                      {metric.label}
+                    </p>
+
                     <p className="metric-value mt-3 text-3xl font-bold text-[#102A43]">
                       {loading ? "..." : metric.value}
                     </p>
                   </div>
+
                   <div
                     className="flex h-11 w-11 items-center justify-center rounded-xl"
-                    style={{ backgroundColor: metric.bg, color: metric.color }}
+                    style={{
+                      backgroundColor: metric.bg,
+                      color: metric.color,
+                    }}
                   >
                     <Icon size={21} />
                   </div>
                 </div>
+
                 <p className="mt-4 text-[11px] text-slate-400">
                   {metric.description}
                 </p>
@@ -404,7 +399,10 @@ export default function Home() {
           })}
         </section>
 
-        <section id="exposition" className="mb-8 grid grid-cols-1 gap-5 xl:grid-cols-5">
+        <section
+          id="exposition"
+          className="mb-8 grid grid-cols-1 gap-5 xl:grid-cols-5"
+        >
           <article className="dashboard-card p-5 xl:col-span-3">
             <div className="mb-5">
               <p className="text-[11px] font-bold uppercase tracking-wider text-[#087F5B]">
@@ -424,12 +422,39 @@ export default function Home() {
               </div>
             ) : employmentChart.length ? (
               <ResponsiveContainer width="100%" height={280}>
-                <BarChart data={employmentChart} margin={{ top: 10, right: 10, left: -20 }}>
-                  <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#EDF1F5" />
-                  <XAxis dataKey="name" tick={{ fontSize: 11, fill: "#718096" }} axisLine={false} tickLine={false} />
-                  <YAxis tick={{ fontSize: 11, fill: "#718096" }} axisLine={false} tickLine={false} unit="%" />
-                  <Tooltip formatter={(value) => [`${value}%`, "Taux d'emploi"]} />
-                  <Bar dataKey="value" fill="#087F5B" radius={[6, 6, 0, 0]} maxBarSize={48} />
+                <BarChart
+                  data={employmentChart}
+                  margin={{ top: 10, right: 10, left: -20 }}
+                >
+                  <CartesianGrid
+                    strokeDasharray="3 3"
+                    vertical={false}
+                    stroke="#EDF1F5"
+                  />
+                  <XAxis
+                    dataKey="name"
+                    tick={{ fontSize: 11, fill: "#718096" }}
+                    axisLine={false}
+                    tickLine={false}
+                  />
+                  <YAxis
+                    tick={{ fontSize: 11, fill: "#718096" }}
+                    axisLine={false}
+                    tickLine={false}
+                    unit="%"
+                  />
+                  <Tooltip
+                    formatter={(value) => [
+                      `${value}%`,
+                      "Taux d'emploi",
+                    ]}
+                  />
+                  <Bar
+                    dataKey="value"
+                    fill="#087F5B"
+                    radius={[6, 6, 0, 0]}
+                    maxBarSize={48}
+                  />
                 </BarChart>
               </ResponsiveContainer>
             ) : (
@@ -471,22 +496,36 @@ export default function Home() {
                       paddingAngle={3}
                     >
                       {exposureData.map((entry, index) => (
-                        <Cell key={entry.name} fill={COLORS[index % COLORS.length]} />
+                        <Cell
+                          key={entry.name}
+                          fill={COLORS[index % COLORS.length]}
+                        />
                       ))}
                     </Pie>
-                    <Tooltip formatter={(value) => [`${value}%`, "Part"]} />
+
+                    <Tooltip
+                      formatter={(value) => [`${value}%`, "Part"]}
+                    />
                   </PieChart>
                 </ResponsiveContainer>
+
                 <div className="space-y-2">
                   {exposureData.map((item, index) => (
-                    <div key={item.name} className="flex items-center justify-between gap-2 text-xs">
+                    <div
+                      key={item.name}
+                      className="flex items-center justify-between gap-2 text-xs"
+                    >
                       <span className="flex items-center gap-2 text-slate-500">
                         <span
                           className="h-2.5 w-2.5 rounded-full"
-                          style={{ backgroundColor: COLORS[index % COLORS.length] }}
+                          style={{
+                            backgroundColor:
+                              COLORS[index % COLORS.length],
+                          }}
                         />
                         {item.name}
                       </span>
+
                       <span className="font-semibold text-[#102A43]">
                         {item.value.toFixed(2)} %
                       </span>
@@ -502,7 +541,10 @@ export default function Home() {
           </article>
         </section>
 
-        <section id="professions" className="dashboard-card mb-8 p-5 md:p-6">
+        <section
+          id="professions"
+          className="dashboard-card mb-8 p-5 md:p-6"
+        >
           <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
             <div>
               <p className="text-[11px] font-bold uppercase tracking-wider text-[#087F5B]">
@@ -515,6 +557,7 @@ export default function Home() {
                 Classement issu du fichier d'analyse OIT.
               </p>
             </div>
+
             <div className="flex items-center gap-2 rounded-xl border border-slate-200 px-3 py-2">
               <Search size={15} className="text-slate-400" />
               <input
@@ -530,16 +573,22 @@ export default function Home() {
             <table className="w-full min-w-[540px] text-left text-sm">
               <thead>
                 <tr className="border-b border-slate-100 text-[10px] uppercase tracking-wider text-slate-400">
-                  <th className="px-3 py-3 font-semibold">Profession (intitulé en français)</th>
+                  <th className="px-3 py-3 font-semibold">
+                    Profession (intitulé en français)
+                  </th>
                   <th className="px-3 py-3 font-semibold">Code ISCO</th>
                   <th className="px-3 py-3 font-semibold">Score OIT</th>
                   <th className="px-3 py-3 font-semibold">Catégorie</th>
                 </tr>
               </thead>
+
               <tbody>
                 {loading ? (
                   <tr>
-                    <td colSpan={4} className="px-3 py-8 text-center text-slate-400">
+                    <td
+                      colSpan={4}
+                      className="px-3 py-8 text-center text-slate-400"
+                    >
                       Chargement...
                     </td>
                   </tr>
@@ -552,24 +601,36 @@ export default function Home() {
                       <td className="px-3 py-4 font-semibold text-[#102A43]">
                         {translateProfession(profession.Title)}
                       </td>
+
                       <td className="px-3 py-4 text-xs text-slate-500">
                         {String(profession.ISCO_08_unique ?? "—")}
                       </td>
+
                       <td className="px-3 py-4 font-bold text-[#087F5B]">
-                        {Number.isFinite(Number(profession.exposition_moyenne_oit))
-                          ? Number(profession.exposition_moyenne_oit).toFixed(2)
+                        {Number.isFinite(
+                          Number(profession.exposition_moyenne_oit),
+                        )
+                          ? Number(
+                              profession.exposition_moyenne_oit,
+                            ).toFixed(2)
                           : "—"}
                       </td>
+
                       <td className="px-3 py-4">
                         <span className="rounded-full bg-[#EAF5F0] px-2.5 py-1 text-[10px] font-semibold text-[#087F5B]">
-                          {translateCategory(profession.categorie_exposition_oit)}
+                          {translateCategory(
+                            profession.categorie_exposition_oit,
+                          )}
                         </span>
                       </td>
                     </tr>
                   ))
                 ) : (
                   <tr>
-                    <td colSpan={4} className="px-3 py-8 text-center text-slate-400">
+                    <td
+                      colSpan={4}
+                      className="px-3 py-8 text-center text-slate-400"
+                    >
                       Aucune profession trouvée.
                     </td>
                   </tr>
@@ -579,23 +640,28 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="methodologie" className="mb-8 rounded-2xl border border-amber-100 bg-[#FFFBF2] p-5">
+        <section
+          id="methodologie"
+          className="mb-8 rounded-2xl border border-amber-100 bg-[#FFFBF2] p-5"
+        >
           <div className="flex items-start gap-3">
             <div className="rounded-xl bg-amber-100 p-2 text-amber-700">
               <CircleHelp size={20} />
             </div>
+
             <div>
               <h3 className="text-sm font-bold text-[#76511B]">
                 Comment interpréter les résultats ?
               </h3>
+
               <p className="mt-2 text-xs leading-6 text-[#806B49]">
-                L'exposition d'une profession à l'intelligence artificielle ne
-                signifie pas nécessairement sa disparition. Elle indique un
-                potentiel de transformation des tâches et des compétences.
-                Les scores d'exposition ne représentent pas le pourcentage de
-                travailleurs qui perdront leur emploi. Les correspondances entre
-                les référentiels professionnels internationaux et le contexte
-                sénégalais comportent également des limites.
+                L'exposition d'une profession à l'intelligence artificielle
+                ne signifie pas nécessairement sa disparition. Elle indique
+                un potentiel de transformation des tâches et des compétences.
+                Les scores d'exposition ne représentent pas le pourcentage
+                de travailleurs qui perdront leur emploi. Les correspondances
+                entre les référentiels professionnels internationaux et le
+                contexte sénégalais comportent également des limites.
               </p>
             </div>
           </div>
@@ -603,6 +669,7 @@ export default function Home() {
 
         <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 py-6 text-[11px] text-slate-400">
           <p>© 2026 AFRICA AI EMPLOYMENT — SÉNÉGAL</p>
+
           <p className="flex items-center gap-2">
             <ShieldCheck size={14} className="text-[#087F5B]" />
             Plateforme de recherche statistique

@@ -17,6 +17,8 @@ Thumbs.db
 
 # Secrets et variables d'environnement
 .env
+.env.*
+!.env.example
 .streamlit/secrets.toml
 
 # Données brutes privées
