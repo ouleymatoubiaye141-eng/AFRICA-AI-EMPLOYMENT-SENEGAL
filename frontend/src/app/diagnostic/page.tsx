@@ -4,7 +4,10 @@ import { useState } from "react";
 import AppNavigation from "@/components/app-navigation";
 import { Loader2, Sparkles } from "lucide-react";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
+const API_URL = (
+  process.env.NEXT_PUBLIC_API_URL ||
+  (process.env.NODE_ENV === "development" ? "http://127.0.0.1:8000" : "")
+).replace(/\/+$/, "");
 
 export default function DiagnosticPage() {
   const [niveau, setNiveau] = useState("");
@@ -23,6 +26,12 @@ export default function DiagnosticPage() {
     setError("");
     setResult(null);
     try {
+      if (!API_URL) {
+        throw new Error(
+          "NEXT_PUBLIC_API_URL n'est pas configurée pour ce déploiement.",
+        );
+      }
+
       const response = await fetch(`${API_URL}/api/diagnostic`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -35,10 +44,29 @@ export default function DiagnosticPage() {
           objectif,
         }),
       });
-      if (!response.ok) throw new Error("Impossible de calculer le diagnostic.");
+      if (!response.ok) {
+        let detail = "";
+        try {
+          const body = await response.json();
+          detail = typeof body.detail === "string" ? body.detail : "";
+        } catch {
+          detail = "";
+        }
+        throw new Error(
+          detail
+            ? `L'API a répondu HTTP ${response.status} : ${detail}`
+            : `L'API a répondu HTTP ${response.status}.`,
+        );
+      }
       setResult(await response.json());
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Erreur de connexion.");
+      if (err instanceof TypeError) {
+        setError(
+          `Impossible de joindre ${API_URL}/api/diagnostic. Vérifie que le backend V2 est déployé et que son CORS autorise ${window.location.origin}.`,
+        );
+      } else {
+        setError(err instanceof Error ? err.message : "Erreur inconnue du diagnostic.");
+      }
     } finally {
       setLoading(false);
     }
